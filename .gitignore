@@ -1,0 +1,84 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Python environments, caches, coverage, and builds
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Disposable workspaces and large simulation intermediates
+/.scratch/
+/tmp/
+*.npy
+*.npz
+*.memmap
+*.checkpoint
+*.dat
+
+# LaTeX build intermediates
+*.tex
+*.sty
+*.cls
+*.bib
+*.bst
+*.zip
+/docs/generated/
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.dvi
+*.ps
+*.latexmkrc.local
+
+# Share English editions; local translations stay outside version control
+*-zh.*
+*_zh.*
+*-zh/
+
+# Local repository instructions
+/CONTRIBUTING.md
+/AGENTS.md
+
+# Figure previews are disposable; the vector figure is shared
+/figures/*.png
+/figures/*.jpg
+/figures/*.jpeg
+
+# Share the small reference dataset; keep other runs local by default
+/results/*
+!/results/math-example/
+/results/math-example/*
+!/results/math-example/*.csv
+!/results/math-example/*.json

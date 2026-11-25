@@ -1,0 +1,102 @@
+[
+  {
+    "N": 45,
+    "B_max": 5,
+    "Q_for_evaluation": 5,
+    "zero_phase": 1,
+    "ell": 5,
+    "M": 32,
+    "total_probability": 1.0000000000000007,
+    "recovery_probability": 0.5004401378489878,
+    "factor_probability": 0.6383160342666171,
+    "noncoprime_count": 14
+  },
+  {
+    "N": 45,
+    "B_max": 8,
+    "Q_for_evaluation": 5,
+    "zero_phase": 1,
+    "ell": 7,
+    "M": 128,
+    "total_probability": 0.9999999999999984,
+    "recovery_probability": 0.40201235368709964,
+    "factor_probability": 0.5428148287783208,
+    "noncoprime_count": 59
+  },
+  {
+    "stream_example": "u7",
+    "parameters": [
+      45,
+      7,
+      3,
+      6
+    ],
+    "trace": [
+      {
+        "j": 0,
+        "N_j": 5,
+        "inverse": 7,
+        "z": 0,
+        "ctrl": 3,
+        "z_prime": 21,
+        "z_next": 2,
+        "Y": 0
+      }
+    ],
+    "s": 3
+  },
+  {
+    "stream_example": "u3",
+    "parameters": [
+      45,
+      3,
+      2,
+      6
+    ],
+    "trace": [
+      {
+        "j": 0,
+        "N_j": 1,
+        "inverse": 3,
+        "z": 0,
+        "ctrl": 3,
+        "z_prime": 9,
+        "z_next": 2,
+        "Y": 0
+      },
+      {
+        "j": 1,
+        "N_j": 3,
+        "inverse": 3,
+        "z": 2,
+        "ctrl": 3,
+        "z_prime": 11,
+        "z_next": 2,
+        "Y": 9
+      }
+    ],
+    "s": 0
+  },
+  {
+    "stream_example": "u11",
+    "parameters": [
+      45,
+      11,
+      4,
+      8
+    ],
+    "trace": [
+      {
+        "j": 0,
+        "N_j": 13,
+        "inverse": 3,
+        "z": 0,
+        "ctrl": 7,
+        "z_prime": 77,
+        "z_next": 4,
+        "Y": 0
+      }
+    ],
+    "s": -2
+  }
+]
