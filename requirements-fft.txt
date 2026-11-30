@@ -1,0 +1,5 @@
+# Optional group B dependency for the in-memory FFT backend.
+# Validated with Python 3.13.1; the DFT reference needs no third-party packages.
+# After activating a compatible virtual environment:
+# python -m pip install -r requirements-fft.txt
+numpy==2.1.3

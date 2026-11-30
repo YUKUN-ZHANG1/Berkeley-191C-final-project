@@ -1,1 +1,1 @@
-"""Planned simulation package; implementations are pending."""
+"""Ideal DFT/FFT simulation; the small quantum-circuit core remains planned."""
