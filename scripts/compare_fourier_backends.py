@@ -1,9 +1,4 @@
-"""Compare group B backends and print compact JSON metrics without writing datasets.
-
-Example: python3.13 scripts/compare_fourier_backends.py --bound 8
-Larger FFT-only example: add --backend fft --bound 64.
-This is a focused correctness/timing check, not the planned experiment runner.
-"""
+"""Compare group B backends and print compact JSON metrics without writing datasets."""
 
 import argparse
 import importlib.metadata
@@ -19,8 +14,8 @@ from jacobi_factoring.oracle import generate_phase_table
 from jacobi_factoring.simulation.fourier import fft_amplitudes, fourier_distribution
 
 
+# Time phase generation and Fourier stages, retaining numerical mass errors
 def main() -> int:
-    """Time phase generation and Fourier stages, retaining numerical mass errors."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--modulus', type=int, default=45, help='Positive odd N')
     parser.add_argument('--bound', type=int, default=8, help='Positive B_max')
@@ -30,14 +25,11 @@ def main() -> int:
     backends = ['dft', 'fft'] if args.backend == 'both' else [args.backend]
 
     try:
-        # Phase generation is A's work; time it separately from B's transforms.
         start = perf_counter()
         phases, _ = generate_phase_table(args.modulus, args.bound, args.zero_phase)
         phase_seconds = perf_counter() - start
         ell, M = register_size(args.bound)
 
-        # Load NumPy and run a one-point FFT before timing the real transform.
-        # This excludes cold import overhead; each reported stage is one run.
         if 'fft' in backends:
             fft_amplitudes([1])
         distributions = {
@@ -68,8 +60,6 @@ def main() -> int:
         },
     )
 
-    # Compare complex amplitudes as well as probabilities: probabilities alone
-    # can hide a sign/conjugation error for the real Jacobi phase table.
     tolerance = 1e-12
     passed = all(
         result.normalization_error <= tolerance for result in distributions.values()
@@ -89,7 +79,6 @@ def main() -> int:
     report['checks_passed'] = passed
     print(json.dumps(report, indent=2))
     return 0 if passed else 1
-
 
 if __name__ == '__main__':
     raise SystemExit(main())

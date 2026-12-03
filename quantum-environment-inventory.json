@@ -1,0 +1,4415 @@
+{
+  "recorded_date": "2026-12-02",
+  "environment": ".venv",
+  "python_version": "3.13.1",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "include_system_site_packages": false,
+  "direct_dependencies": {
+    "numpy": "2.1.3",
+    "cirq-core": "1.7.0",
+    "qualtran": "0.7.0",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "sympy": "1.14.0"
+  },
+  "direct_import_names": {
+    "numpy": "numpy",
+    "cirq-core": "cirq",
+    "qualtran": "qualtran",
+    "matplotlib": "matplotlib",
+    "psutil": "psutil",
+    "sympy": "sympy"
+  },
+  "application_distribution_count": 164,
+  "bootstrap_distribution_count": 1,
+  "package_count_including_bootstrap": 165,
+  "packages": [
+    {
+      "distribution": "annotated-types",
+      "normalized_name": "annotated-types",
+      "version": "0.8.0",
+      "classification": "transitive",
+      "required_by": [
+        "pydantic"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 35766,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "anyio",
+      "normalized_name": "anyio",
+      "version": "4.16.0",
+      "classification": "transitive",
+      "required_by": [
+        "httpx",
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+        "idna>=2.8",
+        "typing_extensions>=4.16.0; python_version < \"3.15\"",
+        "trio>=0.32.0; extra == \"trio\""
+      ],
+      "recorded_file_bytes": 548789,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "anywidget",
+      "normalized_name": "anywidget",
+      "version": "0.11.0",
+      "classification": "transitive",
+      "required_by": [
+        "qsharp-widgets"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "ipywidgets>=7.6.0",
+        "psygnal>=0.8.1",
+        "typing-extensions>=4.2.0",
+        "watchfiles>=1.1.0; extra == 'dev'"
+      ],
+      "recorded_file_bytes": 1239618,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "appdirs",
+      "normalized_name": "appdirs",
+      "version": "1.4.4",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 34920,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "appnope",
+      "normalized_name": "appnope",
+      "version": "1.0.0",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 7009,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "argon2-cffi",
+      "normalized_name": "argon2-cffi",
+      "version": "25.1.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "argon2-cffi-bindings"
+      ],
+      "recorded_file_bytes": 33676,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "argon2-cffi-bindings",
+      "normalized_name": "argon2-cffi-bindings",
+      "version": "26.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "argon2-cffi"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "cffi>=1.0.1; python_version < \"3.14\"",
+        "cffi>=2; python_version >= \"3.14\" and python_version < \"3.15\"",
+        "cffi>=2.1.1; python_version >= \"3.15\""
+      ],
+      "recorded_file_bytes": 80027,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "arrow",
+      "normalized_name": "arrow",
+      "version": "1.4.0",
+      "classification": "transitive",
+      "required_by": [
+        "isoduration"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "python-dateutil>=2.7.0",
+        "backports.zoneinfo==0.2.1;python_version<'3.9'",
+        "tzdata;python_version>='3.9'",
+        "doc8 ; extra == \"doc\"",
+        "sphinx>=7.0.0 ; extra == \"doc\"",
+        "sphinx-autobuild ; extra == \"doc\"",
+        "sphinx-autodoc-typehints ; extra == \"doc\"",
+        "sphinx_rtd_theme>=1.3.0 ; extra == \"doc\"",
+        "dateparser==1.* ; extra == \"test\"",
+        "pre-commit ; extra == \"test\"",
+        "pytest ; extra == \"test\"",
+        "pytest-cov ; extra == \"test\"",
+        "pytest-mock ; extra == \"test\"",
+        "pytz==2025.2 ; extra == \"test\"",
+        "simplejson==3.* ; extra == \"test\""
+      ],
+      "recorded_file_bytes": 304506,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "asttokens",
+      "normalized_name": "asttokens",
+      "version": "3.0.2",
+      "classification": "transitive",
+      "required_by": [
+        "stack-data"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "astroid<5,>=2; extra == \"astroid\"",
+        "astroid<5,>=2; extra == \"test\"",
+        "pytest<9.0; extra == \"test\"",
+        "pytest-cov; extra == \"test\"",
+        "pytest-xdist; extra == \"test\""
+      ],
+      "recorded_file_bytes": 79677,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "async-lru",
+      "normalized_name": "async-lru",
+      "version": "2.4.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "typing_extensions>=4.0.0; python_version < \"3.11\""
+      ],
+      "recorded_file_bytes": 27836,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "attrs",
+      "normalized_name": "attrs",
+      "version": "26.1.0",
+      "classification": "transitive",
+      "required_by": [
+        "cirq-core",
+        "jsonschema",
+        "qualtran",
+        "referencing"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 231125,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "autograd",
+      "normalized_name": "autograd",
+      "version": "1.8.0",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy<3",
+        "scipy; extra == 'scipy'",
+        "pytest; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-xdist; extra == 'test'"
+      ],
+      "recorded_file_bytes": 154912,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "autoray",
+      "normalized_name": "autoray",
+      "version": "0.8.4",
+      "classification": "transitive",
+      "required_by": [
+        "cotengra",
+        "pennylane",
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "astroid; extra == 'docs'",
+        "furo; extra == 'docs'",
+        "ipython; extra == 'docs'",
+        "myst-nb; extra == 'docs'",
+        "setuptools-scm; extra == 'docs'",
+        "sphinx; extra == 'docs'",
+        "sphinx-autoapi; extra == 'docs'",
+        "sphinx-copybutton; extra == 'docs'",
+        "coverage; extra == 'tests'",
+        "numpy; extra == 'tests'",
+        "pytest; extra == 'tests'",
+        "pytest-cov; extra == 'tests'"
+      ],
+      "recorded_file_bytes": 1481249,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "babel",
+      "normalized_name": "babel",
+      "version": "2.19.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "freezegun~=1.0; extra == 'dev'",
+        "jinja2>=3.0; extra == 'dev'",
+        "pytest-cov; extra == 'dev'",
+        "pytest>=6.0; extra == 'dev'",
+        "pytz; extra == 'dev'",
+        "setuptools; extra == 'dev'",
+        "tzdata; (sys_platform == 'win32') and extra == 'dev'"
+      ],
+      "recorded_file_bytes": 33396715,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "bartiq",
+      "normalized_name": "bartiq",
+      "version": "0.12.1",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "ipytree (>=0.2.2,<0.3.0) ; extra == \"jupyter\"",
+        "ipywidgets (>=8.1.2,<9.0.0) ; extra == \"jupyter\"",
+        "pydantic (>=2.7,<3.0)",
+        "qref (>=0.11.0,<0.12.0)",
+        "scipy (>=1.14.1,<2.0.0) ; extra == \"optimization\"",
+        "sympy (>=1.12,<2.0)",
+        "traitlets (>=5.14.3,<6.0.0) ; extra == \"jupyter\""
+      ],
+      "recorded_file_bytes": 159668,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "beautifulsoup4",
+      "normalized_name": "beautifulsoup4",
+      "version": "4.15.0",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "soupsieve>=1.6.1",
+        "typing-extensions>=4.0.0",
+        "cchardet; extra == 'cchardet'",
+        "chardet; extra == 'chardet'",
+        "charset-normalizer; extra == 'charset-normalizer'",
+        "html5lib; extra == 'html5lib'",
+        "lxml; extra == 'lxml'"
+      ],
+      "recorded_file_bytes": 404869,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "bleach",
+      "normalized_name": "bleach",
+      "version": "6.4.0",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [
+        "css"
+      ],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "webencodings",
+        "tinycss2>=1.1.0; extra == \"css\""
+      ],
+      "recorded_file_bytes": 659264,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "blinker",
+      "normalized_name": "blinker",
+      "version": "1.9.0",
+      "classification": "transitive",
+      "required_by": [
+        "flask"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 23897,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "cachetools",
+      "normalized_name": "cachetools",
+      "version": "8.0.5",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 75676,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "certifi",
+      "normalized_name": "certifi",
+      "version": "2026.11.20",
+      "classification": "transitive",
+      "required_by": [
+        "httpcore",
+        "httpx",
+        "requests"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 231462,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "cffi",
+      "normalized_name": "cffi",
+      "version": "2.1.1",
+      "classification": "transitive",
+      "required_by": [
+        "argon2-cffi-bindings"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pycparser; implementation_name != \"PyPy\""
+      ],
+      "recorded_file_bytes": 613667,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "charset-normalizer",
+      "normalized_name": "charset-normalizer",
+      "version": "3.5.3",
+      "classification": "transitive",
+      "required_by": [
+        "requests"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 1236032,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "cirq-core",
+      "normalized_name": "cirq-core",
+      "version": "1.7.0",
+      "classification": "direct",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "attrs>=21.3.0",
+        "duet>=0.2.8",
+        "matplotlib~=3.9",
+        "networkx~=3.4",
+        "numpy~=2.1",
+        "pandas<3.1.0.dev,>=2.3",
+        "scipy~=1.15",
+        "sympy",
+        "tqdm>=4.12",
+        "ply>=3.6; extra == \"contrib\"",
+        "pylatex~=1.4; extra == \"contrib\"",
+        "quimb~=1.8; extra == \"contrib\"",
+        "opt_einsum; extra == \"contrib\""
+      ],
+      "recorded_file_bytes": 7562440,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead.",
+      "project_purpose": "Quantum circuits, QFT and small dense state-vector verification."
+    },
+    {
+      "distribution": "click",
+      "normalized_name": "click",
+      "version": "8.5.1",
+      "classification": "transitive",
+      "required_by": [
+        "flask"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 448203,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "comm",
+      "normalized_name": "comm",
+      "version": "0.2.3",
+      "classification": "transitive",
+      "required_by": [
+        "dash",
+        "ipykernel",
+        "ipywidgets"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest; extra == 'test'"
+      ],
+      "recorded_file_bytes": 17234,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "contourpy",
+      "normalized_name": "contourpy",
+      "version": "1.4.0",
+      "classification": "transitive",
+      "required_by": [
+        "matplotlib"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy>=2.0",
+        "myst-parser; extra == \"docs\"",
+        "sphinx; extra == \"docs\"",
+        "sphinx-book-theme; extra == \"docs\"",
+        "sphinx-copybutton; extra == \"docs\"",
+        "bokeh; extra == \"bokeh\"",
+        "selenium; extra == \"bokeh\"",
+        "contourpy[bokeh,docs]; extra == \"mypy\"",
+        "bokeh; extra == \"mypy\"",
+        "docutils-stubs; extra == \"mypy\"",
+        "mypy==2.1.0; extra == \"mypy\"",
+        "types-Pillow; extra == \"mypy\"",
+        "contourpy[test-no-images]; extra == \"test\"",
+        "matplotlib; extra == \"test\"",
+        "pre-commit; extra == \"test\"",
+        "Pillow; extra == \"test\"",
+        "pytest; extra == \"test-no-images\"",
+        "pytest-cov; extra == \"test-no-images\"",
+        "pytest-rerunfailures<16; extra == \"test-no-images\"",
+        "pytest-xdist; extra == \"test-no-images\"",
+        "wurlitzer; extra == \"test-no-images\""
+      ],
+      "recorded_file_bytes": 1047047,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "cotengra",
+      "normalized_name": "cotengra",
+      "version": "0.8.4",
+      "classification": "transitive",
+      "required_by": [
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "autoray",
+        "astroid; extra == 'docs'",
+        "furo; extra == 'docs'",
+        "ipython; extra == 'docs'",
+        "myst-nb; extra == 'docs'",
+        "setuptools-scm; extra == 'docs'",
+        "sphinx; extra == 'docs'",
+        "sphinx-autoapi; extra == 'docs'",
+        "sphinx-copybutton; extra == 'docs'",
+        "sphinx-design; extra == 'docs'",
+        "cmaes; extra == 'recommended'",
+        "cotengrust; extra == 'recommended'",
+        "cytoolz; extra == 'recommended'",
+        "kahypar; extra == 'recommended'",
+        "matplotlib; extra == 'recommended'",
+        "networkx; extra == 'recommended'",
+        "numpy; extra == 'recommended'",
+        "opt-einsum; extra == 'recommended'",
+        "optuna; extra == 'recommended'",
+        "ray; extra == 'recommended'",
+        "tqdm; extra == 'recommended'"
+      ],
+      "recorded_file_bytes": 1046159,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "cycler",
+      "normalized_name": "cycler",
+      "version": "0.12.1",
+      "classification": "transitive",
+      "required_by": [
+        "matplotlib"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "ipython ; extra == 'docs'",
+        "matplotlib ; extra == 'docs'",
+        "numpydoc ; extra == 'docs'",
+        "sphinx ; extra == 'docs'",
+        "pytest ; extra == 'tests'",
+        "pytest-cov ; extra == 'tests'",
+        "pytest-xdist ; extra == 'tests'"
+      ],
+      "recorded_file_bytes": 22088,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "cytoolz",
+      "normalized_name": "cytoolz",
+      "version": "1.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "toolz>=0.8.0",
+        "toolz>=1.2.0; python_version >= \"3.15\"",
+        "cython>=0.29; extra == \"cython\""
+      ],
+      "recorded_file_bytes": 7181171,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "dash",
+      "normalized_name": "dash",
+      "version": "4.5.2",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "Flask<3.2,>=1.0.4",
+        "Werkzeug<3.2",
+        "plotly>=5.0.0",
+        "importlib-metadata",
+        "typing_extensions>=4.1.1",
+        "requests",
+        "retrying",
+        "nest-asyncio",
+        "setuptools",
+        "janus>=1.0.0",
+        "pydantic>=2.10",
+        "comm",
+        "flask[async]; extra == \"async\"",
+        "black==22.3.0; extra == \"ci\"",
+        "flake8==7.3.0; extra == \"ci\"",
+        "flaky==3.8.1; extra == \"ci\"",
+        "flask-talisman==1.1.0; extra == \"ci\"",
+        "httpx; extra == \"ci\"",
+        "ipython<9.0.0; extra == \"ci\"",
+        "mimesis<=22.2.0; extra == \"ci\"",
+        "mock==5.2.0; extra == \"ci\"",
+        "msgspec; extra == \"ci\"",
+        "numpy<=2.5.4; extra == \"ci\"",
+        "orjson>=3.10.11; extra == \"ci\"",
+        "openpyxl; extra == \"ci\"",
+        "pandas>=1.4.0; extra == \"ci\"",
+        "pyarrow; extra == \"ci\"",
+        "pylint==4.0.9; extra == \"ci\"",
+        "pytest-mock; extra == \"ci\"",
+        "pytest-split; extra == \"ci\"",
+        "pytest-sugar==1.1.1; extra == \"ci\"",
+        "pyzmq>=26.0.0; extra == \"ci\"",
+        "xlrd>=2.0.1; extra == \"ci\"",
+        "pytest-rerunfailures; extra == \"ci\"",
+        "pytest-timeout; extra == \"ci\"",
+        "jupyterlab<4.0.0; extra == \"ci\"",
+        "pyright==1.1.414; extra == \"ci\"",
+        "mypy==2.4.1; extra == \"ci\"",
+        "coloredlogs>=15.0.1; extra == \"dev\"",
+        "fire>=0.4.0; extra == \"dev\"",
+        "PyYAML>=5.4.1; extra == \"dev\"",
+        "beautifulsoup4>=4.8.2; extra == \"testing\"",
+        "cryptography; extra == \"testing\"",
+        "lxml>=4.6.2; extra == \"testing\"",
+        "percy-python-selenium>=1.0.0; extra == \"testing\"",
+        "pytest>=6.0.2; extra == \"testing\"",
+        "requests[security]>=2.21.0; extra == \"testing\"",
+        "selenium<=4.52.0,>=4.11.0; extra == \"testing\"",
+        "waitress>=1.4.4; extra == \"testing\"",
+        "multiprocess>=0.70.12; extra == \"testing\"",
+        "psutil>=5.8.0; extra == \"testing\"",
+        "dash_testing_stub>=0.0.2; extra == \"testing\"",
+        "redis<=8.1.0,>=3.5.3; extra == \"celery\"",
+        "kombu<5.8.0; extra == \"celery\"",
+        "celery[redis]<5.8.0,>=5.1.2; extra == \"celery\"",
+        "diskcache>=5.2.1; extra == \"diskcache\"",
+        "multiprocess>=0.70.12; extra == \"diskcache\"",
+        "psutil>=5.8.0; extra == \"diskcache\"",
+        "msgspec; extra == \"diskcache\"",
+        "redis<=8.1.0,>=3.5.3; extra == \"redis\"",
+        "msgspec; extra == \"redis\"",
+        "flask-compress; extra == \"compress\"",
+        "fastapi; extra == \"fastapi\"",
+        "uvicorn[standard]; extra == \"fastapi\"",
+        "quart; extra == \"quart\"",
+        "plotly-cloud; extra == \"cloud\"",
+        "dash-ag-grid; extra == \"ag-grid\"",
+        "msgspec; extra == \"shared-storage\""
+      ],
+      "recorded_file_bytes": 39509604,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "debugpy",
+      "normalized_name": "debugpy",
+      "version": "1.8.22",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 13035246,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "defusedxml",
+      "normalized_name": "defusedxml",
+      "version": "0.7.1",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 67384,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "diastatic-malt",
+      "normalized_name": "diastatic-malt",
+      "version": "2.15.3",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "termcolor"
+      ],
+      "recorded_file_bytes": 465538,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "duet",
+      "normalized_name": "duet",
+      "version": "0.2.9",
+      "classification": "transitive",
+      "required_by": [
+        "cirq-core"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "typing-extensions (>=3.10.0) ; python_version <= \"3.7\"",
+        "black (==22.3.0) ; extra == 'dev_env'",
+        "isort (==5.7.*) ; extra == 'dev_env'",
+        "mypy (==0.931.*) ; extra == 'dev_env'",
+        "pylint (==2.10.*) ; extra == 'dev_env'",
+        "pytest (==6.2.*) ; extra == 'dev_env'",
+        "twine (==3.3.*) ; extra == 'dev_env'",
+        "wheel ; extra == 'dev_env'"
+      ],
+      "recorded_file_bytes": 87669,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "executing",
+      "normalized_name": "executing",
+      "version": "2.3.0",
+      "classification": "transitive",
+      "required_by": [
+        "stack-data"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pysource-minimize>=0.10.1; extra == \"tests\"",
+        "asttokens>=2.1.0; extra == \"tests\"",
+        "ipython; extra == \"tests\"",
+        "pytest; extra == \"tests\"",
+        "coverage[toml]; extra == \"tests\"",
+        "coverage-enable-subprocess; extra == \"tests\"",
+        "littleutils; extra == \"tests\"",
+        "rich; python_version >= \"3.11\" and extra == \"tests\""
+      ],
+      "recorded_file_bytes": 98128,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "fastjsonschema",
+      "normalized_name": "fastjsonschema",
+      "version": "2.22.3",
+      "classification": "transitive",
+      "required_by": [
+        "nbformat"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "colorama; extra == \"devel\"",
+        "jsonschema; extra == \"devel\"",
+        "json-spec; extra == \"devel\"",
+        "pylint; extra == \"devel\"",
+        "pytest; extra == \"devel\"",
+        "pytest-benchmark; extra == \"devel\"",
+        "pytest-cache; extra == \"devel\"",
+        "validictory; extra == \"devel\""
+      ],
+      "recorded_file_bytes": 95891,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "Flask",
+      "normalized_name": "flask",
+      "version": "3.1.3",
+      "classification": "transitive",
+      "required_by": [
+        "dash"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "blinker>=1.9.0",
+        "click>=8.1.3",
+        "importlib-metadata>=3.6.0; python_version < '3.10'",
+        "itsdangerous>=2.2.0",
+        "jinja2>=3.1.2",
+        "markupsafe>=2.1.1",
+        "werkzeug>=3.1.0",
+        "asgiref>=3.2 ; extra == \"async\"",
+        "python-dotenv ; extra == \"dotenv\""
+      ],
+      "recorded_file_bytes": 342725,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "fonttools",
+      "normalized_name": "fonttools",
+      "version": "4.69.1",
+      "classification": "transitive",
+      "required_by": [
+        "matplotlib"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "scipy; platform_python_implementation != \"PyPy\" and extra == \"avar\"",
+        "contourpy; extra == \"avar\"",
+        "lxml>=4.0; extra == \"lxml\"",
+        "brotli>=1.2.1; platform_python_implementation == \"CPython\" and extra == \"woff\"",
+        "brotlicffi>=1.2.1.0; platform_python_implementation != \"CPython\" and extra == \"woff\"",
+        "zopfli>=0.1.4; extra == \"woff\"",
+        "unicodedata2>=18.0.0; python_version <= \"3.15\" and extra == \"unicode\"",
+        "lz4>=1.7.4.2; extra == \"graphite\"",
+        "scipy; platform_python_implementation != \"PyPy\" and extra == \"interpolatable\"",
+        "munkres; platform_python_implementation == \"PyPy\" and extra == \"interpolatable\"",
+        "pycairo; extra == \"interpolatable\"",
+        "matplotlib; extra == \"plot\"",
+        "sympy; extra == \"symfont\"",
+        "xattr; sys_platform == \"darwin\" and extra == \"type1\"",
+        "skia-pathops>=0.5.0; extra == \"pathops\"",
+        "uharfbuzz>=0.45.0; extra == \"repacker\"",
+        "scipy; platform_python_implementation != \"PyPy\" and extra == \"all\"",
+        "contourpy; extra == \"all\"",
+        "lxml>=4.0; extra == \"all\"",
+        "brotli>=1.2.1; platform_python_implementation == \"CPython\" and extra == \"all\"",
+        "brotlicffi>=1.2.1.0; platform_python_implementation != \"CPython\" and extra == \"all\"",
+        "zopfli>=0.1.4; extra == \"all\"",
+        "unicodedata2>=18.0.0; python_version <= \"3.15\" and extra == \"all\"",
+        "lz4>=1.7.4.2; extra == \"all\"",
+        "scipy; platform_python_implementation != \"PyPy\" and extra == \"all\"",
+        "munkres; platform_python_implementation == \"PyPy\" and extra == \"all\"",
+        "pycairo; extra == \"all\"",
+        "matplotlib; extra == \"all\"",
+        "sympy; extra == \"all\"",
+        "xattr; sys_platform == \"darwin\" and extra == \"all\"",
+        "skia-pathops>=0.5.0; extra == \"all\"",
+        "uharfbuzz>=0.45.0; extra == \"all\""
+      ],
+      "recorded_file_bytes": 16858358,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "fqdn",
+      "normalized_name": "fqdn",
+      "version": "1.6.0",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "cached-property>=1.3.0; python_version < \"3.8\"",
+        "myst-parser>=3.0; python_version >= \"3.9\" and extra == \"docs\"",
+        "sphinx>=7.2; python_version >= \"3.9\" and extra == \"docs\""
+      ],
+      "recorded_file_bytes": 31885,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "fxpmath",
+      "normalized_name": "fxpmath",
+      "version": "0.4.10",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy"
+      ],
+      "recorded_file_bytes": 276431,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "galois",
+      "normalized_name": "galois",
+      "version": "0.4.12",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy>=1.21.0",
+        "numba>=0.55",
+        "typing_extensions>=4.0.0"
+      ],
+      "recorded_file_bytes": 11022075,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "gast",
+      "normalized_name": "gast",
+      "version": "0.7.0",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 107732,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "graphviz",
+      "normalized_name": "graphviz",
+      "version": "0.20.3",
+      "classification": "transitive",
+      "required_by": [
+        "qref"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "tox >=3 ; extra == 'dev'",
+        "flake8 ; extra == 'dev'",
+        "pep8-naming ; extra == 'dev'",
+        "wheel ; extra == 'dev'",
+        "twine ; extra == 'dev'",
+        "sphinx <7,>=5 ; extra == 'docs'",
+        "sphinx-autodoc-typehints ; extra == 'docs'",
+        "sphinx-rtd-theme ; extra == 'docs'",
+        "pytest <8.1,>=7 ; extra == 'test'",
+        "pytest-mock >=3 ; extra == 'test'",
+        "pytest-cov ; extra == 'test'",
+        "coverage ; extra == 'test'"
+      ],
+      "recorded_file_bytes": 133783,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "h11",
+      "normalized_name": "h11",
+      "version": "0.16.0",
+      "classification": "transitive",
+      "required_by": [
+        "httpcore"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 102695,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "httpcore",
+      "normalized_name": "httpcore",
+      "version": "1.0.9",
+      "classification": "transitive",
+      "required_by": [
+        "httpx"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "certifi",
+        "h11>=0.16",
+        "anyio<5.0,>=4.0; extra == 'asyncio'",
+        "h2<5,>=3; extra == 'http2'",
+        "socksio==1.*; extra == 'socks'",
+        "trio<1.0,>=0.22.0; extra == 'trio'"
+      ],
+      "recorded_file_bytes": 285073,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "httpx",
+      "normalized_name": "httpx",
+      "version": "0.29.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "anyio",
+        "certifi",
+        "httpcore==1.*",
+        "idna",
+        "brotli; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+        "brotlicffi; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+        "click==8.*; extra == 'cli'",
+        "pygments==2.*; extra == 'cli'",
+        "rich<15,>=10; extra == 'cli'",
+        "h2<5,>=3; extra == 'http2'",
+        "socksio==1.*; extra == 'socks'",
+        "zstandard>=0.18.0; extra == 'zstd'"
+      ],
+      "recorded_file_bytes": 293398,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "idna",
+      "normalized_name": "idna",
+      "version": "3.20",
+      "classification": "transitive",
+      "required_by": [
+        "anyio",
+        "httpx",
+        "jsonschema",
+        "requests"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "ruff >= 0.16.0 ; extra == \"all\"",
+        "mypy >= 1.11.2 ; extra == \"all\"",
+        "ty >= 0.0.37 ; extra == \"all\"",
+        "pytest >= 8.3.2 ; extra == \"all\"",
+        "hypothesis >= 6.141.1 ; extra == \"all\"",
+        "coverage >= 7.10.0 ; extra == \"all\""
+      ],
+      "recorded_file_bytes": 341192,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "importlib_metadata",
+      "normalized_name": "importlib-metadata",
+      "version": "10.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "dash"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "zipp>=3.20",
+        "lazy-importer>=0.1; python_version < \"3.15\"",
+        "pytest!=8.1.*,>=6; extra == \"test\"",
+        "packaging; extra == \"test\"",
+        "pyfakefs; extra == \"test\"",
+        "pytest-perf>=0.17; extra == \"test\"",
+        "sphinx>=3.5; extra == \"doc\"",
+        "jaraco.packaging>=9.3; extra == \"doc\"",
+        "rst.linker>=1.9; extra == \"doc\"",
+        "furo; extra == \"doc\"",
+        "sphinx-lint; extra == \"doc\"",
+        "jaraco.tidelift>=1.4; extra == \"doc\"",
+        "ipython; extra == \"perf\"",
+        "pytest-checkdocs>=2.14; extra == \"check\"",
+        "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+        "pytest-cov; extra == \"cover\"",
+        "pytest-enabler>=3.4; extra == \"enabler\"",
+        "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\""
+      ],
+      "recorded_file_bytes": 90969,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "ipykernel",
+      "normalized_name": "ipykernel",
+      "version": "7.4.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "appnope>=0.1.2; platform_system == 'Darwin'",
+        "comm>=0.1.1",
+        "debugpy>=1.6.5",
+        "ipython>=7.23.1",
+        "jupyter-client>=8.9.0",
+        "jupyter-core!=6.0.*,>=5.1",
+        "matplotlib-inline>=0.1",
+        "nest-asyncio2>=1.7.0",
+        "packaging>=22",
+        "pyzmq>=25",
+        "tornado>=6.5.7",
+        "traitlets>=5.4.0"
+      ],
+      "recorded_file_bytes": 371953,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "ipython",
+      "normalized_name": "ipython",
+      "version": "9.19.1",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "ipywidgets",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "colorama>=0.4.4; sys_platform == \"win32\"",
+        "ipython-pygments-lexers>=1.0.0",
+        "jedi>=0.18.2",
+        "matplotlib-inline>=0.1.6",
+        "pexpect>4.6; sys_platform != \"win32\" and sys_platform != \"emscripten\"",
+        "prompt_toolkit<3.1.0,>=3.0.41",
+        "psutil>=7; sys_platform != \"emscripten\" and sys_platform != \"cygwin\" and sys_platform != \"android\"",
+        "pygments>=2.14.0",
+        "stack_data>=0.6.0",
+        "traitlets>=5.13.0",
+        "typing_extensions>=4.6; python_version < \"3.12\"",
+        "black; extra == \"black\"",
+        "docrepr; extra == \"doc\"",
+        "intersphinx_registry; extra == \"doc\"",
+        "ipykernel; extra == \"doc\"",
+        "ipython[matplotlib,test]; extra == \"doc\"",
+        "setuptools>=80.0; extra == \"doc\"",
+        "sphinx_toml==0.0.4; extra == \"doc\"",
+        "sphinx-rtd-theme>=0.1.8; extra == \"doc\"",
+        "sphinx>=8.0; extra == \"doc\"",
+        "typing_extensions; extra == \"doc\"",
+        "pytest>=7.0.0; extra == \"test\"",
+        "pytest-asyncio>=1.0.0; extra == \"test\"",
+        "testpath>=0.2; extra == \"test\"",
+        "packaging>=23.0.0; extra == \"test\"",
+        "setuptools>=80.0; extra == \"test\"",
+        "ipython[test]; extra == \"test-extra\"",
+        "curio; extra == \"test-extra\"",
+        "jupyter_ai; extra == \"test-extra\"",
+        "ipython[matplotlib]; extra == \"test-extra\"",
+        "nbformat; extra == \"test-extra\"",
+        "nbclient; extra == \"test-extra\"",
+        "ipykernel>6.30; extra == \"test-extra\"",
+        "numpy>=2.0; extra == \"test-extra\"",
+        "pandas>2.1; extra == \"test-extra\"",
+        "trio>=0.22.0; extra == \"test-extra\"",
+        "matplotlib>3.9; extra == \"matplotlib\"",
+        "ipython[doc,matplotlib,test,test_extra]; extra == \"all\"",
+        "argcomplete>=3.0; extra == \"all\""
+      ],
+      "recorded_file_bytes": 2067856,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "ipython_pygments_lexers",
+      "normalized_name": "ipython-pygments-lexers",
+      "version": "1.1.1",
+      "classification": "transitive",
+      "required_by": [
+        "ipython"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pygments"
+      ],
+      "recorded_file_bytes": 22568,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "ipywidgets",
+      "normalized_name": "ipywidgets",
+      "version": "8.1.9",
+      "classification": "transitive",
+      "required_by": [
+        "anywidget",
+        "pyzx",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "comm>=0.1.3",
+        "ipython>=6.1.0",
+        "traitlets>=4.3.1",
+        "widgetsnbextension~=4.0.16",
+        "jupyterlab_widgets~=3.0.17",
+        "jsonschema; extra == \"test\"",
+        "ipykernel; extra == \"test\"",
+        "pytest>=3.6.0; extra == \"test\"",
+        "pytest-cov; extra == \"test\"",
+        "pytz; extra == \"test\""
+      ],
+      "recorded_file_bytes": 403530,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "isoduration",
+      "normalized_name": "isoduration",
+      "version": "20.11.0",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "arrow (>=0.15.0)"
+      ],
+      "recorded_file_bytes": 22929,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "itsdangerous",
+      "normalized_name": "itsdangerous",
+      "version": "2.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "flask"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 45830,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "janus",
+      "normalized_name": "janus",
+      "version": "2.1.1",
+      "classification": "transitive",
+      "required_by": [
+        "dash"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 43265,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jedi",
+      "normalized_name": "jedi",
+      "version": "0.20.1",
+      "classification": "transitive",
+      "required_by": [
+        "ipython"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "parso <0.9.0,>=0.8.7",
+        "Django ; extra == 'dev'",
+        "attrs ; extra == 'dev'",
+        "colorama ; extra == 'dev'",
+        "docopt ; extra == 'dev'",
+        "flake8 ==7.1.2 ; extra == 'dev'",
+        "pytest <9.0.0 ; extra == 'dev'",
+        "types-setuptools ==80.9.0.20250529 ; extra == 'dev'",
+        "typing-extensions ; extra == 'dev'",
+        "zuban ==0.7.0 ; extra == 'dev'",
+        "Jinja2 ==3.1.6 ; extra == 'docs'",
+        "MarkupSafe ==3.0.3 ; extra == 'docs'",
+        "Pygments ==2.20.0 ; extra == 'docs'",
+        "Sphinx ==9.1.0 ; extra == 'docs'",
+        "alabaster ==1.0.0 ; extra == 'docs'",
+        "babel ==2.18.0 ; extra == 'docs'",
+        "certifi ==2026.4.22 ; extra == 'docs'",
+        "charset-normalizer ==3.4.7 ; extra == 'docs'",
+        "docutils ==0.22.4 ; extra == 'docs'",
+        "idna ==3.13 ; extra == 'docs'",
+        "imagesize ==2.0.0 ; extra == 'docs'",
+        "iniconfig ==2.3.0 ; extra == 'docs'",
+        "packaging ==26.2 ; extra == 'docs'",
+        "pluggy ==1.6.0 ; extra == 'docs'",
+        "pytest ==9.0.3 ; extra == 'docs'",
+        "requests ==2.33.1 ; extra == 'docs'",
+        "roman-numerals ==4.1.0 ; extra == 'docs'",
+        "snowballstemmer ==3.0.1 ; extra == 'docs'",
+        "sphinx-rtd-theme ==3.1.0 ; extra == 'docs'",
+        "sphinxcontrib-applehelp ==2.0.0 ; extra == 'docs'",
+        "sphinxcontrib-devhelp ==2.0.0 ; extra == 'docs'",
+        "sphinxcontrib-htmlhelp ==2.1.0 ; extra == 'docs'",
+        "sphinxcontrib-jquery ==4.1 ; extra == 'docs'",
+        "sphinxcontrib-jsmath ==1.0.1 ; extra == 'docs'",
+        "sphinxcontrib-qthelp ==2.0.0 ; extra == 'docs'",
+        "sphinxcontrib-serializinghtml ==2.0.0 ; extra == 'docs'",
+        "urllib3 ==2.6.3 ; extra == 'docs'"
+      ],
+      "recorded_file_bytes": 13889460,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "Jinja2",
+      "normalized_name": "jinja2",
+      "version": "3.1.6",
+      "classification": "transitive",
+      "required_by": [
+        "flask",
+        "jupyter-server",
+        "jupyterlab",
+        "jupyterlab-server",
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "MarkupSafe>=2.0",
+        "Babel>=2.7 ; extra == \"i18n\""
+      ],
+      "recorded_file_bytes": 494556,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "json5",
+      "normalized_name": "json5",
+      "version": "0.17.3",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 125499,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jsonpointer",
+      "normalized_name": "jsonpointer",
+      "version": "3.12",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 25706,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jsonschema",
+      "normalized_name": "jsonschema",
+      "version": "4.26.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-events",
+        "jupyterlab-server",
+        "nbformat"
+      ],
+      "enabled_extras": [
+        "format-nongpl"
+      ],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "attrs>=22.2.0",
+        "jsonschema-specifications>=2023.03.6",
+        "referencing>=0.28.4",
+        "rpds-py>=0.25.0",
+        "fqdn; extra == 'format'",
+        "idna; extra == 'format'",
+        "isoduration; extra == 'format'",
+        "jsonpointer>1.13; extra == 'format'",
+        "rfc3339-validator; extra == 'format'",
+        "rfc3987; extra == 'format'",
+        "uri-template; extra == 'format'",
+        "webcolors>=1.11; extra == 'format'",
+        "fqdn; extra == 'format-nongpl'",
+        "idna; extra == 'format-nongpl'",
+        "isoduration; extra == 'format-nongpl'",
+        "jsonpointer>1.13; extra == 'format-nongpl'",
+        "rfc3339-validator; extra == 'format-nongpl'",
+        "rfc3986-validator>0.1.0; extra == 'format-nongpl'",
+        "rfc3987-syntax>=1.1.0; extra == 'format-nongpl'",
+        "uri-template; extra == 'format-nongpl'",
+        "webcolors>=24.6.0; extra == 'format-nongpl'"
+      ],
+      "recorded_file_bytes": 472546,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jsonschema-specifications",
+      "normalized_name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "referencing>=0.31.0"
+      ],
+      "recorded_file_bytes": 44041,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter_builder",
+      "normalized_name": "jupyter-builder",
+      "version": "1.3.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab",
+        "notebook"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jupyter-core",
+        "traitlets",
+        "build; extra == 'dev'",
+        "hatch; extra == 'dev'",
+        "mypy; extra == 'dev'",
+        "pre-commit; extra == 'dev'",
+        "ruff==0.17.3; extra == 'dev'",
+        "copier<10,>=9.3; extra == 'test'",
+        "coverage[toml]>=7.10.6; extra == 'test'",
+        "deptry; extra == 'test'",
+        "jinja2-time; extra == 'test'",
+        "jsonschema; extra == 'test'",
+        "pytest-check-links>=0.7; extra == 'test'",
+        "pytest-cov>=7; extra == 'test'",
+        "pytest>=7.3; extra == 'test'"
+      ],
+      "recorded_file_bytes": 2750885,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter_client",
+      "normalized_name": "jupyter-client",
+      "version": "8.10.0",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "jupyter-server",
+        "nbclient"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jupyter-core>=5.1",
+        "python-dateutil>=2.8.2",
+        "pyzmq>=25.0",
+        "tornado>=6.4.1",
+        "traitlets>=5.3",
+        "typing-extensions>=4.13.0",
+        "ipykernel; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx-autodoc-typehints; extra == 'docs'",
+        "sphinx>=4; extra == 'docs'",
+        "sphinxcontrib-github-alt; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "orjson; extra == 'orjson'",
+        "anyio; extra == 'test'",
+        "coverage; extra == 'test'",
+        "ipykernel>=6.14; extra == 'test'",
+        "msgpack; extra == 'test'",
+        "mypy; (platform_python_implementation != 'PyPy') and extra == 'test'",
+        "paramiko; (sys_platform == 'win32') and extra == 'test'",
+        "pre-commit; extra == 'test'",
+        "pytest; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-jupyter[client]>=0.6.2; extra == 'test'",
+        "pytest-timeout; extra == 'test'"
+      ],
+      "recorded_file_bytes": 358722,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter_core",
+      "normalized_name": "jupyter-core",
+      "version": "5.9.1",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "jupyter-builder",
+        "jupyter-client",
+        "jupyter-server",
+        "jupyterlab",
+        "nbclient",
+        "nbconvert",
+        "nbformat"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "platformdirs>=2.5",
+        "traitlets>=5.3",
+        "intersphinx-registry; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx-autodoc-typehints; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "traitlets; extra == 'docs'",
+        "ipykernel; extra == 'test'",
+        "pre-commit; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest<9; extra == 'test'"
+      ],
+      "recorded_file_bytes": 89987,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter-events",
+      "normalized_name": "jupyter-events",
+      "version": "0.12.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jsonschema[format-nongpl]>=4.18.0",
+        "packaging",
+        "python-json-logger>=2.0.4",
+        "pyyaml>=5.3",
+        "referencing",
+        "rfc3339-validator",
+        "rfc3986-validator>=0.1.1",
+        "traitlets>=5.3",
+        "click; extra == 'cli'",
+        "rich; extra == 'cli'",
+        "jupyterlite-sphinx; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme>=0.16; extra == 'docs'",
+        "sphinx>=8; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "click; extra == 'test'",
+        "pre-commit; extra == 'test'",
+        "pytest-asyncio>=0.19.0; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest>=7.0; extra == 'test'",
+        "rich; extra == 'test'"
+      ],
+      "recorded_file_bytes": 46042,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter-lsp",
+      "normalized_name": "jupyter-lsp",
+      "version": "2.3.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jupyter_server>=1.1.2",
+        "importlib_metadata>=4.8.3; python_version < \"3.10\""
+      ],
+      "recorded_file_bytes": 247211,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter_server",
+      "normalized_name": "jupyter-server",
+      "version": "2.21.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-lsp",
+        "jupyterlab",
+        "jupyterlab-server",
+        "notebook",
+        "notebook-shim"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "anyio>=3.1.0",
+        "argon2-cffi>=21.1",
+        "jinja2>=3.0.3",
+        "jupyter-client>=7.4.4",
+        "jupyter-core!=5.0.*,>=4.12",
+        "jupyter-events>=0.11.0",
+        "jupyter-server-terminals>=0.4.4",
+        "nbconvert>=6.4.4",
+        "nbformat>=5.3.0",
+        "overrides>=5.0; python_version < '3.12'",
+        "packaging>=22.0",
+        "prometheus-client>=0.9",
+        "pywinpty!=3.0.4,>=2.0.1; os_name == 'nt'",
+        "pyzmq>=24",
+        "send2trash>=1.8.2",
+        "terminado>=0.8.3",
+        "tornado>=6.2.0",
+        "traitlets>=5.6.0",
+        "websocket-client>=1.7",
+        "ipykernel; extra == 'docs'",
+        "jinja2; extra == 'docs'",
+        "jupyter-client; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "nbformat; extra == 'docs'",
+        "prometheus-client; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "send2trash; extra == 'docs'",
+        "sphinx-autodoc-typehints; extra == 'docs'",
+        "sphinx<9.0; extra == 'docs'",
+        "sphinxcontrib-github-alt; extra == 'docs'",
+        "sphinxcontrib-openapi>=0.8.0; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "sphinxemoji; extra == 'docs'",
+        "tornado; extra == 'docs'",
+        "typing-extensions; extra == 'docs'",
+        "flaky; extra == 'test'",
+        "ipykernel; extra == 'test'",
+        "pre-commit; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest-jupyter[server]>=0.7; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest<10,>=7.0; extra == 'test'",
+        "requests; extra == 'test'"
+      ],
+      "recorded_file_bytes": 1711804,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyter_server_terminals",
+      "normalized_name": "jupyter-server-terminals",
+      "version": "0.5.4",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pywinpty>=2.0.3; os_name == 'nt'",
+        "terminado>=0.8.3",
+        "jinja2; extra == 'docs'",
+        "jupyter-server; extra == 'docs'",
+        "mistune<4.0; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "nbformat; extra == 'docs'",
+        "packaging; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinxcontrib-github-alt; extra == 'docs'",
+        "sphinxcontrib-openapi; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "sphinxemoji; extra == 'docs'",
+        "tornado; extra == 'docs'",
+        "jupyter-server>=2.0.0; extra == 'test'",
+        "pytest-jupyter[server]>=0.5.3; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest>=7.0; extra == 'test'"
+      ],
+      "recorded_file_bytes": 29875,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyterlab",
+      "normalized_name": "jupyterlab",
+      "version": "4.6.6",
+      "classification": "transitive",
+      "required_by": [
+        "notebook"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "async-lru>=1.0.0",
+        "httpx<1,>=0.25.0",
+        "ipykernel!=6.30.0,>=6.5.0",
+        "jinja2>=3.0.3",
+        "jupyter-builder>=1.0.2",
+        "jupyter-core",
+        "jupyter-lsp>=2.0.0",
+        "jupyter-server<3,>=2.19.0",
+        "jupyterlab-server<3,>=2.28.0",
+        "notebook-shim>=0.2",
+        "packaging>=23.2",
+        "tomli>=1.2.2; python_version < '3.11'",
+        "tornado>=6.2.0",
+        "traitlets",
+        "typing-extensions>=4.4.0; python_version < '3.12'",
+        "build; extra == 'dev'",
+        "bump2version; extra == 'dev'",
+        "coverage; extra == 'dev'",
+        "hatch; extra == 'dev'",
+        "pre-commit; extra == 'dev'",
+        "pytest-cov; extra == 'dev'",
+        "ruff==0.15.15; extra == 'dev'",
+        "shellcheck-py; extra == 'dev'",
+        "altair==6.0.0; extra == 'docs-screenshots'",
+        "ipykernel<7.0; extra == 'docs-screenshots'",
+        "ipython==8.16.1; extra == 'docs-screenshots'",
+        "ipywidgets==8.1.5; extra == 'docs-screenshots'",
+        "jupyterlab-geojson==3.4.0; extra == 'docs-screenshots'",
+        "jupyterlab-language-pack-zh-cn==4.3.post1; extra == 'docs-screenshots'",
+        "matplotlib==3.10.0; extra == 'docs-screenshots'",
+        "nbconvert>=7.0.0; extra == 'docs-screenshots'",
+        "pandas==2.2.3; extra == 'docs-screenshots'",
+        "scipy==1.15.1; extra == 'docs-screenshots'",
+        "coverage; extra == 'test'",
+        "pytest-check-links>=0.7; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-jupyter>=0.5.3; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest-tornasync; extra == 'test'",
+        "pytest-xdist; extra == 'test'",
+        "pytest>=7.0; extra == 'test'",
+        "requests; extra == 'test'",
+        "requests-cache; extra == 'test'",
+        "virtualenv; extra == 'test'",
+        "copier<10,>=9; extra == 'upgrade-extension'",
+        "jinja2-time<0.3; extra == 'upgrade-extension'",
+        "pydantic<3.0; extra == 'upgrade-extension'",
+        "pyyaml-include<3.0; extra == 'upgrade-extension'",
+        "tomli-w<2.0; extra == 'upgrade-extension'"
+      ],
+      "recorded_file_bytes": 41832801,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyterlab_pygments",
+      "normalized_name": "jupyterlab-pygments",
+      "version": "0.3.0",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 36317,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyterlab_server",
+      "normalized_name": "jupyterlab-server",
+      "version": "2.28.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab",
+        "notebook"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "babel>=2.10",
+        "jinja2>=3.0.3",
+        "json5>=0.9.0",
+        "jsonschema>=4.18.0",
+        "jupyter-server<3,>=1.21",
+        "packaging>=21.3",
+        "requests>=2.31",
+        "autodoc-traits; extra == 'docs'",
+        "jinja2<3.2.0; extra == 'docs'",
+        "mistune<4; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx; extra == 'docs'",
+        "sphinx-copybutton; extra == 'docs'",
+        "sphinxcontrib-openapi>0.8; extra == 'docs'",
+        "openapi-core~=0.18.0; extra == 'openapi'",
+        "ruamel-yaml; extra == 'openapi'",
+        "hatch; extra == 'test'",
+        "ipykernel; extra == 'test'",
+        "openapi-core~=0.18.0; extra == 'test'",
+        "openapi-spec-validator<0.8.0,>=0.6.0; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-jupyter[server]>=0.6.2; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest<8,>=7.0; extra == 'test'",
+        "requests-mock; extra == 'test'",
+        "ruamel-yaml; extra == 'test'",
+        "sphinxcontrib-spelling; extra == 'test'",
+        "strict-rfc3339; extra == 'test'",
+        "werkzeug; extra == 'test'"
+      ],
+      "recorded_file_bytes": 184653,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "jupyterlab_widgets",
+      "normalized_name": "jupyterlab-widgets",
+      "version": "3.0.17",
+      "classification": "transitive",
+      "required_by": [
+        "ipywidgets"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 727988,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "kiwisolver",
+      "normalized_name": "kiwisolver",
+      "version": "1.5.1",
+      "classification": "transitive",
+      "required_by": [
+        "matplotlib"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 241896,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "lark",
+      "normalized_name": "lark",
+      "version": "1.3.1",
+      "classification": "transitive",
+      "required_by": [
+        "pyzx",
+        "rfc3987-syntax"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "regex; extra == \"regex\"",
+        "js2py; extra == \"nearley\"",
+        "atomicwrites; extra == \"atomic-cache\"",
+        "interegular<0.4.0,>=0.3.1; extra == \"interegular\""
+      ],
+      "recorded_file_bytes": 354351,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "lazy-importer",
+      "normalized_name": "lazy-importer",
+      "version": "0.1.0",
+      "classification": "transitive",
+      "required_by": [
+        "importlib-metadata"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 33162,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "llvmlite",
+      "normalized_name": "llvmlite",
+      "version": "0.50.0",
+      "classification": "transitive",
+      "required_by": [
+        "numba"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 130450938,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "MarkupSafe",
+      "normalized_name": "markupsafe",
+      "version": "3.0.4",
+      "classification": "transitive",
+      "required_by": [
+        "flask",
+        "jinja2",
+        "nbconvert",
+        "werkzeug"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 72904,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "matplotlib",
+      "normalized_name": "matplotlib",
+      "version": "3.11.2",
+      "classification": "direct",
+      "required_by": [
+        "cirq-core",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "contourpy>=1.0.1",
+        "cycler>=0.10",
+        "fonttools>=4.28.2",
+        "kiwisolver>=1.3.1",
+        "numpy>=1.25",
+        "packaging>=20.0",
+        "pillow>=9",
+        "pyparsing>=3",
+        "python-dateutil>=2.7"
+      ],
+      "recorded_file_bytes": 23805080,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead.",
+      "project_purpose": "F: render saved metrics to PNG/PDF without rerunning simulations."
+    },
+    {
+      "distribution": "matplotlib-inline",
+      "normalized_name": "matplotlib-inline",
+      "version": "0.2.2",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "ipython"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "traitlets",
+        "flake8 ; extra == \"test\"",
+        "nbdime ; extra == \"test\"",
+        "nbval ; extra == \"test\"",
+        "notebook ; extra == \"test\"",
+        "pytest ; extra == \"test\"",
+        "matplotlib ; extra == \"test\""
+      ],
+      "recorded_file_bytes": 20581,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "mistune",
+      "normalized_name": "mistune",
+      "version": "3.4.0",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "typing-extensions; python_version < \"3.11\""
+      ],
+      "recorded_file_bytes": 209139,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "mpmath",
+      "normalized_name": "mpmath",
+      "version": "1.3.0",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran",
+        "sympy"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest (>=4.6) ; extra == 'develop'",
+        "pycodestyle ; extra == 'develop'",
+        "pytest-cov ; extra == 'develop'",
+        "codecov ; extra == 'develop'",
+        "wheel ; extra == 'develop'",
+        "sphinx ; extra == 'docs'",
+        "gmpy2 (>=2.1.0a4) ; (platform_python_implementation != \"PyPy\") and extra == 'gmpy'",
+        "pytest (>=4.6) ; extra == 'tests'"
+      ],
+      "recorded_file_bytes": 1942524,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "narwhals",
+      "normalized_name": "narwhals",
+      "version": "2.30.0",
+      "classification": "transitive",
+      "required_by": [
+        "plotly"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "cudf-cu12>=24.10.0 ; sys_platform == 'linux' and extra == 'cudf'",
+        "dask[dataframe]>=2024.8 ; extra == 'dask'",
+        "narwhals-dask>=0.1.0 ; extra == 'dask'",
+        "duckdb>=1.1 ; extra == 'duckdb'",
+        "ibis-framework>=6.0.0 ; extra == 'ibis'",
+        "packaging>=21.3 ; extra == 'ibis'",
+        "pyarrow-hotfix>=0.7 ; extra == 'ibis'",
+        "modin>=0.22.0 ; extra == 'modin'",
+        "pandas>=1.3.4 ; extra == 'pandas'",
+        "polars>=0.20.4 ; extra == 'polars'",
+        "pyarrow>=13.0.0 ; extra == 'pyarrow'",
+        "pyspark>=3.5.0 ; extra == 'pyspark'",
+        "pyspark[connect]>=3.5.0 ; extra == 'pyspark-connect'",
+        "narwhals[duckdb] ; extra == 'sql'",
+        "sqlparse>=0.5.5 ; extra == 'sql'",
+        "sqlframe>=3.22.0,!=3.39.3 ; extra == 'sqlframe'"
+      ],
+      "recorded_file_bytes": 2135353,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "nbclient",
+      "normalized_name": "nbclient",
+      "version": "0.11.0",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jupyter-client>=7.0.0",
+        "jupyter-core>=5.4.0",
+        "nbformat>=5.2.0",
+        "traitlets>=5.13",
+        "pre-commit; extra == 'dev'",
+        "autodoc-traits; extra == 'docs'",
+        "flaky; extra == 'docs'",
+        "ipykernel>=6.19.3; extra == 'docs'",
+        "ipython; extra == 'docs'",
+        "ipywidgets; extra == 'docs'",
+        "mock; extra == 'docs'",
+        "moto; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "nbconvert>=7.1.0; extra == 'docs'",
+        "pytest-asyncio>=1.3.0; extra == 'docs'",
+        "pytest-cov>=4.0; extra == 'docs'",
+        "pytest<10,>=9.0.1; extra == 'docs'",
+        "sphinx-book-theme; extra == 'docs'",
+        "sphinx>=1.7; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "testpath; extra == 'docs'",
+        "xmltodict; extra == 'docs'",
+        "flaky; extra == 'test'",
+        "ipykernel>=6.19.3; extra == 'test'",
+        "ipython; extra == 'test'",
+        "ipywidgets; extra == 'test'",
+        "nbconvert>=7.1.0; extra == 'test'",
+        "pytest-asyncio>=1.3.0; extra == 'test'",
+        "pytest-cov>=4.0; extra == 'test'",
+        "pytest<10,>=9.0.1; extra == 'test'",
+        "testpath; extra == 'test'",
+        "xmltodict; extra == 'test'"
+      ],
+      "recorded_file_bytes": 80300,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "nbconvert",
+      "normalized_name": "nbconvert",
+      "version": "7.17.2",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "beautifulsoup4",
+        "bleach[css]!=5.0.0",
+        "defusedxml",
+        "importlib-metadata>=3.6; python_version < '3.10'",
+        "jinja2>=3.0",
+        "jupyter-core>=4.7",
+        "jupyterlab-pygments",
+        "markupsafe>=2.0",
+        "mistune<4,>=2.0.3",
+        "nbclient>=0.5.0",
+        "nbformat>=5.7",
+        "packaging",
+        "pandocfilters>=1.4.1",
+        "pygments>=2.4.1",
+        "traitlets>=5.1",
+        "flaky; extra == 'all'",
+        "intersphinx-registry; extra == 'all'",
+        "ipykernel; extra == 'all'",
+        "ipython; extra == 'all'",
+        "ipywidgets>=7.5; extra == 'all'",
+        "myst-parser; extra == 'all'",
+        "nbsphinx>=0.2.12; extra == 'all'",
+        "playwright; extra == 'all'",
+        "pydata-sphinx-theme; extra == 'all'",
+        "pyqtwebengine>=5.15; extra == 'all'",
+        "pytest>=7; extra == 'all'",
+        "sphinx>=5.0.2; extra == 'all'",
+        "sphinxcontrib-spelling; extra == 'all'",
+        "tornado>=6.1; extra == 'all'",
+        "intersphinx-registry; extra == 'docs'",
+        "ipykernel; extra == 'docs'",
+        "ipython; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "nbsphinx>=0.2.12; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx>=5.0.2; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "pyqtwebengine>=5.15; extra == 'qtpdf'",
+        "pyqtwebengine>=5.15; extra == 'qtpng'",
+        "tornado>=6.1; extra == 'serve'",
+        "flaky; extra == 'test'",
+        "ipykernel; extra == 'test'",
+        "ipywidgets>=7.5; extra == 'test'",
+        "pytest>=7; extra == 'test'",
+        "playwright; extra == 'webpdf'"
+      ],
+      "recorded_file_bytes": 934632,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "nbformat",
+      "normalized_name": "nbformat",
+      "version": "5.11.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server",
+        "nbclient",
+        "nbconvert",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "fastjsonschema>=2.15",
+        "jsonschema>=2.6",
+        "jupyter-core!=5.0.*,>=4.12",
+        "traitlets>=5.1",
+        "intersphinx-registry; extra == 'docs'",
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx; extra == 'docs'",
+        "sphinxcontrib-github-alt; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "packaging; extra == 'test'",
+        "pre-commit; extra == 'test'",
+        "pytest; extra == 'test'",
+        "testpath; extra == 'test'"
+      ],
+      "recorded_file_bytes": 285737,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "nest-asyncio",
+      "normalized_name": "nest-asyncio",
+      "version": "1.6.0",
+      "classification": "transitive",
+      "required_by": [
+        "dash"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 11733,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "nest-asyncio2",
+      "normalized_name": "nest-asyncio2",
+      "version": "1.7.4",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 23806,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "networkx",
+      "normalized_name": "networkx",
+      "version": "3.7",
+      "classification": "transitive",
+      "required_by": [
+        "cirq-core",
+        "pennylane",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "asv>=0.6.5; extra == \"benchmarking\"",
+        "py-rattler<0.22,>=0.21; extra == \"benchmarking\"",
+        "virtualenv; extra == \"benchmarking\"",
+        "numpy>=2.2; extra == \"default\"",
+        "scipy>=1.15; extra == \"default\"",
+        "matplotlib>=3.10; extra == \"default\"",
+        "pandas>=2.3; extra == \"default\"",
+        "pre-commit>=4.1; extra == \"developer\"",
+        "mypy>=1.15; extra == \"developer\"",
+        "sphinx>=8.0; extra == \"doc\"",
+        "pydata-sphinx-theme>=0.16; extra == \"doc\"",
+        "sphinx-gallery>=0.18; extra == \"doc\"",
+        "numpydoc>=1.8.0; extra == \"doc\"",
+        "pillow>=10; extra == \"doc\"",
+        "texext>=0.6.7; extra == \"doc\"",
+        "myst-nb>=1.1; extra == \"doc\"",
+        "intersphinx-registry; extra == \"doc\"",
+        "osmnx>=2.0.0; extra == \"example\"",
+        "momepy>=0.7.2; extra == \"example\"",
+        "contextily>=1.6; extra == \"example\"",
+        "seaborn>=0.13; extra == \"example\"",
+        "cairocffi>=1.7; extra == \"example\"",
+        "igraph>=0.11; extra == \"example\"",
+        "scikit-learn>=1.6; extra == \"example\"",
+        "iplotx>=0.9.0; extra == \"example\"",
+        "hiveplotlib>=0.28; extra == \"example\"",
+        "lxml>=4.6; extra == \"extra\"",
+        "pygraphviz>=2.0; extra == \"extra\"",
+        "pydot>=3.0.1; extra == \"extra\"",
+        "sympy>=1.10; extra == \"extra\"",
+        "build>=0.10; extra == \"release\"",
+        "twine>=4.0; extra == \"release\"",
+        "wheel>=0.40; extra == \"release\"",
+        "changelist==0.5; extra == \"release\"",
+        "pytest>=7.2; extra == \"test\"",
+        "pytest-cov>=4.0; extra == \"test\"",
+        "pytest-xdist>=3.0; extra == \"test\"",
+        "pytest-mpl; extra == \"test-extras\"",
+        "pytest-randomly; extra == \"test-extras\""
+      ],
+      "recorded_file_bytes": 7237768,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "notebook",
+      "normalized_name": "notebook",
+      "version": "7.6.5",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jupyter-builder<2,>=1.0.2",
+        "jupyter-server<3,>=2.19.0",
+        "jupyterlab-server<3,>=2.28.0",
+        "jupyterlab<4.7,>=4.6.6",
+        "notebook-shim<0.3,>=0.2",
+        "tornado>=6.2.0",
+        "hatch; extra == 'dev'",
+        "pre-commit; extra == 'dev'",
+        "myst-parser; extra == 'docs'",
+        "nbsphinx; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx>=1.3.6; extra == 'docs'",
+        "sphinxcontrib-github-alt; extra == 'docs'",
+        "sphinxcontrib-spelling; extra == 'docs'",
+        "ipykernel; extra == 'test'",
+        "jupyter-server[test]<3,>=2.19.0; extra == 'test'",
+        "jupyterlab-server[test]<3,>=2.28.0; extra == 'test'",
+        "nbval; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest-tornasync; extra == 'test'",
+        "pytest>=7.0; extra == 'test'",
+        "requests; extra == 'test'"
+      ],
+      "recorded_file_bytes": 17158790,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "notebook_shim",
+      "normalized_name": "notebook-shim",
+      "version": "0.2.4",
+      "classification": "transitive",
+      "required_by": [
+        "jupyterlab",
+        "notebook"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "jupyter-server<3,>=1.8",
+        "pytest; extra == 'test'",
+        "pytest-console-scripts; extra == 'test'",
+        "pytest-jupyter; extra == 'test'",
+        "pytest-tornasync; extra == 'test'"
+      ],
+      "recorded_file_bytes": 33328,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "numba",
+      "normalized_name": "numba",
+      "version": "0.68.1",
+      "classification": "transitive",
+      "required_by": [
+        "galois",
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "llvmlite<0.51,>=0.50.0dev0",
+        "numpy<2.6,>=1.22"
+      ],
+      "recorded_file_bytes": 12301110,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "numpy",
+      "normalized_name": "numpy",
+      "version": "2.1.3",
+      "classification": "direct",
+      "required_by": [
+        "autograd",
+        "cirq-core",
+        "contourpy",
+        "fxpmath",
+        "galois",
+        "matplotlib",
+        "numba",
+        "pandas",
+        "pennylane",
+        "pyzx",
+        "qualtran",
+        "quimb",
+        "rustworkx",
+        "scipy"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 18684214,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead.",
+      "project_purpose": "FFT, complex arrays, validation, and reproducible sampling."
+    },
+    {
+      "distribution": "packaging",
+      "normalized_name": "packaging",
+      "version": "26.4",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "jupyter-events",
+        "jupyter-server",
+        "jupyterlab",
+        "jupyterlab-server",
+        "matplotlib",
+        "nbconvert",
+        "pennylane",
+        "plotly"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 531311,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pandas",
+      "normalized_name": "pandas",
+      "version": "3.0.6",
+      "classification": "transitive",
+      "required_by": [
+        "cirq-core"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy>=1.26.0; python_version < \"3.14\"",
+        "numpy>=2.3.3; python_version >= \"3.14\"",
+        "python-dateutil>=2.8.2",
+        "tzdata; sys_platform == \"win32\"",
+        "tzdata; sys_platform == \"emscripten\"",
+        "hypothesis>=6.116.0; extra == \"test\"",
+        "pytest<9.1,>=8.3.4; extra == \"test\"",
+        "pytest-xdist>=3.6.1; extra == \"test\"",
+        "pyarrow>=13.0.0; extra == \"pyarrow\"",
+        "bottleneck>=1.4.2; extra == \"performance\"",
+        "numba>=0.60.0; extra == \"performance\"",
+        "numexpr>=2.10.2; extra == \"performance\"",
+        "scipy>=1.14.1; extra == \"computation\"",
+        "xarray>=2024.10.0; extra == \"computation\"",
+        "fsspec>=2024.10.0; extra == \"fss\"",
+        "s3fs>=2024.10.0; extra == \"aws\"",
+        "gcsfs>=2024.10.0; extra == \"gcp\"",
+        "odfpy>=1.4.1; extra == \"excel\"",
+        "openpyxl>=3.1.5; extra == \"excel\"",
+        "python-calamine>=0.3.0; extra == \"excel\"",
+        "pyxlsb>=1.0.10; extra == \"excel\"",
+        "xlrd>=2.0.1; extra == \"excel\"",
+        "xlsxwriter>=3.2.0; extra == \"excel\"",
+        "pyarrow>=13.0.0; extra == \"parquet\"",
+        "pyarrow>=13.0.0; extra == \"feather\"",
+        "pyiceberg>=0.8.1; extra == \"iceberg\"",
+        "tables>=3.10.1; extra == \"hdf5\"",
+        "pyreadstat>=1.2.8; extra == \"spss\"",
+        "SQLAlchemy>=2.0.36; extra == \"postgresql\"",
+        "psycopg2>=2.9.10; extra == \"postgresql\"",
+        "adbc-driver-postgresql>=1.2.0; extra == \"postgresql\"",
+        "SQLAlchemy>=2.0.36; extra == \"mysql\"",
+        "pymysql>=1.1.1; extra == \"mysql\"",
+        "SQLAlchemy>=2.0.36; extra == \"sql-other\"",
+        "adbc-driver-postgresql>=1.2.0; extra == \"sql-other\"",
+        "adbc-driver-sqlite>=1.2.0; extra == \"sql-other\"",
+        "beautifulsoup4>=4.12.3; extra == \"html\"",
+        "html5lib>=1.1; extra == \"html\"",
+        "lxml>=5.3.0; extra == \"html\"",
+        "lxml>=5.3.0; extra == \"xml\"",
+        "matplotlib>=3.9.3; extra == \"plot\"",
+        "jinja2>=3.1.5; extra == \"output-formatting\"",
+        "tabulate>=0.9.0; extra == \"output-formatting\"",
+        "PyQt5>=5.15.9; extra == \"clipboard\"",
+        "qtpy>=2.4.2; extra == \"clipboard\"",
+        "zstandard>=0.23.0; extra == \"compression\"",
+        "pytz>=2020.1; extra == \"timezone\"",
+        "adbc-driver-postgresql>=1.2.0; extra == \"all\"",
+        "adbc-driver-sqlite>=1.2.0; extra == \"all\"",
+        "beautifulsoup4>=4.12.3; extra == \"all\"",
+        "bottleneck>=1.4.2; extra == \"all\"",
+        "fastparquet>=2024.11.0; extra == \"all\"",
+        "fsspec>=2024.10.0; extra == \"all\"",
+        "gcsfs>=2024.10.0; extra == \"all\"",
+        "html5lib>=1.1; extra == \"all\"",
+        "hypothesis>=6.116.0; extra == \"all\"",
+        "jinja2>=3.1.5; extra == \"all\"",
+        "lxml>=5.3.0; extra == \"all\"",
+        "matplotlib>=3.9.3; extra == \"all\"",
+        "numba>=0.60.0; extra == \"all\"",
+        "numexpr>=2.10.2; extra == \"all\"",
+        "odfpy>=1.4.1; extra == \"all\"",
+        "openpyxl>=3.1.5; extra == \"all\"",
+        "psycopg2>=2.9.10; extra == \"all\"",
+        "pyarrow>=13.0.0; extra == \"all\"",
+        "pyiceberg>=0.8.1; extra == \"all\"",
+        "pymysql>=1.1.1; extra == \"all\"",
+        "PyQt5>=5.15.9; extra == \"all\"",
+        "pyreadstat>=1.2.8; extra == \"all\"",
+        "pytest>=8.3.4; extra == \"all\"",
+        "pytest-xdist>=3.6.1; extra == \"all\"",
+        "python-calamine>=0.3.0; extra == \"all\"",
+        "pytz>=2020.1; extra == \"all\"",
+        "pyxlsb>=1.0.10; extra == \"all\"",
+        "qtpy>=2.4.2; extra == \"all\"",
+        "scipy>=1.14.1; extra == \"all\"",
+        "s3fs>=2024.10.0; extra == \"all\"",
+        "SQLAlchemy>=2.0.36; extra == \"all\"",
+        "tables>=3.10.1; extra == \"all\"",
+        "tabulate>=0.9.0; extra == \"all\"",
+        "xarray>=2024.10.0; extra == \"all\"",
+        "xlrd>=2.0.1; extra == \"all\"",
+        "xlsxwriter>=3.2.0; extra == \"all\"",
+        "zstandard>=0.23.0; extra == \"all\""
+      ],
+      "recorded_file_bytes": 39105776,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pandocfilters",
+      "normalized_name": "pandocfilters",
+      "version": "1.5.1",
+      "classification": "transitive",
+      "required_by": [
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 19672,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "parso",
+      "normalized_name": "parso",
+      "version": "0.8.7",
+      "classification": "transitive",
+      "required_by": [
+        "jedi"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "flake8 ==5.0.4 ; extra == 'qa'",
+        "types-setuptools ==67.2.0.1 ; extra == 'qa'",
+        "zuban ==0.5.1 ; extra == 'qa'",
+        "docopt ; extra == 'testing'",
+        "pytest ; extra == 'testing'"
+      ],
+      "recorded_file_bytes": 352167,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pennylane",
+      "normalized_name": "pennylane",
+      "version": "0.45.1",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane-lightning",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "scipy",
+        "networkx",
+        "rustworkx>=0.14.0",
+        "autograd<1.9",
+        "appdirs",
+        "autoray==0.8.4",
+        "cachetools",
+        "pennylane-lightning>=0.45",
+        "requests",
+        "tomlkit",
+        "typing_extensions",
+        "packaging",
+        "diastatic-malt",
+        "numpy>=2.0",
+        "gast",
+        "cvxpy; extra == \"kernels\"",
+        "cvxopt; extra == \"kernels\""
+      ],
+      "recorded_file_bytes": 24376107,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pennylane_lightning",
+      "normalized_name": "pennylane-lightning",
+      "version": "0.45.0",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pennylane>=0.44",
+        "scipy-openblas32>=0.3.26",
+        "pennylane-lightning-kokkos; extra == \"kokkos\"",
+        "pennylane-lightning-amdgpu; extra == \"amdgpu\"",
+        "pennylane-lightning-gpu; extra == \"gpu\"",
+        "pennylane-lightning-tensor; extra == \"tensor\""
+      ],
+      "recorded_file_bytes": 8515278,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pexpect",
+      "normalized_name": "pexpect",
+      "version": "4.9.0",
+      "classification": "transitive",
+      "required_by": [
+        "ipython"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "ptyprocess (>=0.5)"
+      ],
+      "recorded_file_bytes": 189524,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pillow",
+      "normalized_name": "pillow",
+      "version": "13.0.0",
+      "classification": "transitive",
+      "required_by": [
+        "matplotlib"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "furo; extra == \"docs\"",
+        "olefile; extra == \"docs\"",
+        "sphinx>=8.2; extra == \"docs\"",
+        "sphinx-autobuild; extra == \"docs\"",
+        "sphinx-copybutton; extra == \"docs\"",
+        "sphinx-inline-tabs; extra == \"docs\"",
+        "sphinxext-opengraph; extra == \"docs\"",
+        "olefile; extra == \"fpx\"",
+        "olefile; extra == \"mic\"",
+        "arro3-compute; extra == \"test-arrow\"",
+        "arro3-core; extra == \"test-arrow\"",
+        "nanoarrow; extra == \"test-arrow\"",
+        "pyarrow; extra == \"test-arrow\"",
+        "coverage>=7.4.2; extra == \"tests\"",
+        "defusedxml; extra == \"tests\"",
+        "markdown2; extra == \"tests\"",
+        "olefile; extra == \"tests\"",
+        "packaging; extra == \"tests\"",
+        "psutil; (sys_platform == \"linux\" or sys_platform == \"darwin\") and extra == \"tests\"",
+        "pytest; extra == \"tests\"",
+        "pytest-cov; extra == \"tests\"",
+        "pytest-timeout; extra == \"tests\"",
+        "pytest-xdist; extra == \"tests\"",
+        "setuptools; extra == \"tests\"",
+        "trove-classifiers>=2024.10.12; extra == \"tests\"",
+        "defusedxml; extra == \"xmp\""
+      ],
+      "recorded_file_bytes": 11955977,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pip",
+      "normalized_name": "pip",
+      "version": "24.3.1",
+      "classification": "bootstrap",
+      "required_by": [],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 5609812,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "platformdirs",
+      "normalized_name": "platformdirs",
+      "version": "4.14.9",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-core"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 683994,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "plotly",
+      "normalized_name": "plotly",
+      "version": "7.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "dash",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "narwhals>=1.15.1",
+        "packaging",
+        "anywidget; extra == 'dev'",
+        "build; extra == 'dev'",
+        "colorcet; extra == 'dev'",
+        "geopandas; extra == 'dev'",
+        "inflect; extra == 'dev'",
+        "jupyter-builder; extra == 'dev'",
+        "jupyterlab; extra == 'dev'",
+        "kaleido>=1.3.0; extra == 'dev'",
+        "numpy>=1.22; extra == 'dev'",
+        "orjson; extra == 'dev'",
+        "pandas; extra == 'dev'",
+        "pdfrw; extra == 'dev'",
+        "pillow; extra == 'dev'",
+        "polars[timezone]; extra == 'dev'",
+        "pyarrow; extra == 'dev'",
+        "pytest; extra == 'dev'",
+        "pytz; extra == 'dev'",
+        "requests; extra == 'dev'",
+        "ruff==0.11.12; extra == 'dev'",
+        "scikit-image; extra == 'dev'",
+        "scipy; extra == 'dev'",
+        "sphinx-gallery; extra == 'dev'",
+        "statsmodels; extra == 'dev'",
+        "xarray; extra == 'dev'",
+        "build; extra == 'dev-build'",
+        "jupyter-builder; extra == 'dev-build'",
+        "pytest; extra == 'dev-build'",
+        "requests; extra == 'dev-build'",
+        "ruff==0.11.12; extra == 'dev-build'",
+        "inflect; extra == 'dev-codegen'",
+        "pytest; extra == 'dev-codegen'",
+        "requests; extra == 'dev-codegen'",
+        "ruff==0.11.12; extra == 'dev-codegen'",
+        "pytest; extra == 'dev-core'",
+        "requests; extra == 'dev-core'",
+        "ruff==0.11.12; extra == 'dev-core'",
+        "contourpy>=1.3.3; (python_version >= '3.14') and extra == 'dev-matplotlib'",
+        "kiwisolver>=1.4.9; extra == 'dev-matplotlib'",
+        "matplotlib; extra == 'dev-matplotlib'",
+        "pytest; extra == 'dev-matplotlib'",
+        "requests; extra == 'dev-matplotlib'",
+        "ruff==0.11.12; extra == 'dev-matplotlib'",
+        "anywidget; extra == 'dev-optional'",
+        "build; extra == 'dev-optional'",
+        "colorcet; extra == 'dev-optional'",
+        "geopandas; extra == 'dev-optional'",
+        "inflect; extra == 'dev-optional'",
+        "jupyter-builder; extra == 'dev-optional'",
+        "jupyterlab; extra == 'dev-optional'",
+        "kaleido>=1.3.0; extra == 'dev-optional'",
+        "numpy>=1.22; extra == 'dev-optional'",
+        "orjson; extra == 'dev-optional'",
+        "pandas; extra == 'dev-optional'",
+        "pdfrw; extra == 'dev-optional'",
+        "pillow; extra == 'dev-optional'",
+        "polars[timezone]; extra == 'dev-optional'",
+        "pyarrow; extra == 'dev-optional'",
+        "pytest; extra == 'dev-optional'",
+        "pytz; extra == 'dev-optional'",
+        "requests; extra == 'dev-optional'",
+        "ruff==0.11.12; extra == 'dev-optional'",
+        "scikit-image; extra == 'dev-optional'",
+        "scipy; extra == 'dev-optional'",
+        "sphinx-gallery; extra == 'dev-optional'",
+        "statsmodels; extra == 'dev-optional'",
+        "xarray; extra == 'dev-optional'",
+        "numpy<2,>=1; extra == 'dev-pandas1'",
+        "pandas<2,>=1; extra == 'dev-pandas1'",
+        "setuptools<82; extra == 'dev-pandas1'",
+        "pandas<3,>=2; extra == 'dev-pandas2'",
+        "pandas>=3; (python_version >= '3.11') and extra == 'dev-pandas3'",
+        "numpy>=1.22; extra == 'express'",
+        "kaleido>=1.3.0; extra == 'kaleido'"
+      ],
+      "recorded_file_bytes": 40285658,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "prometheus_client",
+      "normalized_name": "prometheus-client",
+      "version": "0.26.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "twisted; extra == \"twisted\"",
+        "aiohttp; extra == \"aiohttp\"",
+        "django; extra == \"django\""
+      ],
+      "recorded_file_bytes": 210027,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "prompt_toolkit",
+      "normalized_name": "prompt-toolkit",
+      "version": "3.0.53",
+      "classification": "transitive",
+      "required_by": [
+        "ipython"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "wcwidth>=0.1.4"
+      ],
+      "recorded_file_bytes": 1383556,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "protobuf",
+      "normalized_name": "protobuf",
+      "version": "7.36.2",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 1656260,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "psutil",
+      "normalized_name": "psutil",
+      "version": "7.2.2",
+      "classification": "direct",
+      "required_by": [
+        "ipython",
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "psleak ; extra == 'dev'",
+        "pytest ; extra == 'dev'",
+        "pytest-instafail ; extra == 'dev'",
+        "pytest-xdist ; extra == 'dev'",
+        "setuptools ; extra == 'dev'",
+        "abi3audit ; extra == 'dev'",
+        "black ; extra == 'dev'",
+        "check-manifest ; extra == 'dev'",
+        "coverage ; extra == 'dev'",
+        "packaging ; extra == 'dev'",
+        "pylint ; extra == 'dev'",
+        "pyperf ; extra == 'dev'",
+        "pypinfo ; extra == 'dev'",
+        "pytest-cov ; extra == 'dev'",
+        "requests ; extra == 'dev'",
+        "rstcheck ; extra == 'dev'",
+        "ruff ; extra == 'dev'",
+        "sphinx ; extra == 'dev'",
+        "sphinx-rtd-theme ; extra == 'dev'",
+        "toml-sort ; extra == 'dev'",
+        "twine ; extra == 'dev'",
+        "validate-pyproject[all] ; extra == 'dev'",
+        "virtualenv ; extra == 'dev'",
+        "vulture ; extra == 'dev'",
+        "wheel ; extra == 'dev'",
+        "colorama ; (os_name == \"nt\") and extra == 'dev'",
+        "pyreadline3 ; (os_name == \"nt\") and extra == 'dev'",
+        "pywin32 ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+        "wheel ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+        "wmi ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+        "psleak ; extra == 'test'",
+        "pytest ; extra == 'test'",
+        "pytest-instafail ; extra == 'test'",
+        "pytest-xdist ; extra == 'test'",
+        "setuptools ; extra == 'test'",
+        "pywin32 ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'",
+        "wheel ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'",
+        "wmi ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'"
+      ],
+      "recorded_file_bytes": 474333,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead.",
+      "project_purpose": "F: available-RAM preflight and managed worker/child RSS monitoring."
+    },
+    {
+      "distribution": "psygnal",
+      "normalized_name": "psygnal",
+      "version": "0.17.0",
+      "classification": "transitive",
+      "required_by": [
+        "anywidget"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "wrapt; extra == 'proxy'",
+        "pydantic; extra == 'pydantic'"
+      ],
+      "recorded_file_bytes": 5115757,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "ptyprocess",
+      "normalized_name": "ptyprocess",
+      "version": "0.7.0",
+      "classification": "transitive",
+      "required_by": [
+        "pexpect",
+        "terminado"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 39291,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pure_eval",
+      "normalized_name": "pure-eval",
+      "version": "0.2.4",
+      "classification": "transitive",
+      "required_by": [
+        "stack-data"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest; extra == \"tests\""
+      ],
+      "recorded_file_bytes": 32176,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pycparser",
+      "normalized_name": "pycparser",
+      "version": "3.12",
+      "classification": "transitive",
+      "required_by": [
+        "cffi"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 261080,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pydantic",
+      "normalized_name": "pydantic",
+      "version": "2.14.4",
+      "classification": "transitive",
+      "required_by": [
+        "bartiq",
+        "dash",
+        "qref"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "annotated-types>=0.6.0",
+        "pydantic-core==2.50.5",
+        "typing-extensions>=4.16.0",
+        "typing-inspection>=0.4.4",
+        "email-validator>=2.0.0; extra == 'email'",
+        "tzdata; (platform_system == 'Windows') and extra == 'timezone'"
+      ],
+      "recorded_file_bytes": 1981481,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pydantic_core",
+      "normalized_name": "pydantic-core",
+      "version": "2.50.5",
+      "classification": "transitive",
+      "required_by": [
+        "pydantic"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "typing-extensions>=4.16.0"
+      ],
+      "recorded_file_bytes": 4862732,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pydot",
+      "normalized_name": "pydot",
+      "version": "4.0.1",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pyparsing>=3.1.0",
+        "ruff; extra == \"lint\"",
+        "mypy; extra == \"types\"",
+        "pydot[lint]; extra == \"dev\"",
+        "pydot[types]; extra == \"dev\"",
+        "chardet; extra == \"dev\"",
+        "parameterized; extra == \"dev\"",
+        "pydot[dev]; extra == \"tests\"",
+        "tox; extra == \"tests\"",
+        "pytest; extra == \"tests\"",
+        "pytest-cov; extra == \"tests\"",
+        "pytest-xdist[psutil]; extra == \"tests\"",
+        "zest.releaser[recommended]; extra == \"release\""
+      ],
+      "recorded_file_bytes": 125473,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "Pygments",
+      "normalized_name": "pygments",
+      "version": "2.21.0",
+      "classification": "transitive",
+      "required_by": [
+        "ipython",
+        "ipython-pygments-lexers",
+        "nbconvert"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "colorama>=0.4.6; extra == 'windows-terminal'"
+      ],
+      "recorded_file_bytes": 4592549,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pyparsing",
+      "normalized_name": "pyparsing",
+      "version": "3.3.3",
+      "classification": "transitive",
+      "required_by": [
+        "matplotlib",
+        "pydot"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "railroad-diagrams ; extra == \"diagrams\"",
+        "jinja2 ; extra == \"diagrams\""
+      ],
+      "recorded_file_bytes": 487130,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pyperclip",
+      "normalized_name": "pyperclip",
+      "version": "1.11.0",
+      "classification": "transitive",
+      "required_by": [
+        "pyzx"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 30491,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pyqir",
+      "normalized_name": "pyqir",
+      "version": "0.12.9",
+      "classification": "transitive",
+      "required_by": [
+        "qdk"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest==9.1.1 ; extra == 'test'"
+      ],
+      "recorded_file_bytes": 5879313,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "python-dateutil",
+      "normalized_name": "python-dateutil",
+      "version": "4.0.0",
+      "classification": "transitive",
+      "required_by": [
+        "arrow",
+        "jupyter-client",
+        "matplotlib",
+        "pandas"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "tzdata"
+      ],
+      "recorded_file_bytes": 322197,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "python-json-logger",
+      "normalized_name": "python-json-logger",
+      "version": "4.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-events"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 38459,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "PyYAML",
+      "normalized_name": "pyyaml",
+      "version": "6.0.4",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-events"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 624104,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pyzmq",
+      "normalized_name": "pyzmq",
+      "version": "27.3.0",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "jupyter-client",
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "cffi; implementation_name == \"pypy\""
+      ],
+      "recorded_file_bytes": 3313476,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "pyzx",
+      "normalized_name": "pyzx",
+      "version": "0.10.9",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy>=1.14",
+        "pyperclip>=1.8.1",
+        "tqdm>=4.56.0",
+        "ipywidgets>=7.5",
+        "lark>=1.2.2",
+        "matplotlib>=2.2; extra == \"dev\"",
+        "mypy~=2.4.0; extra == \"dev\"",
+        "types-tqdm~=4.66; extra == \"dev\"",
+        "types-pyperclip~=1.11; extra == \"dev\"",
+        "qiskit~=1.0.0; extra == \"test\"",
+        "qiskit_qasm3_import~=0.4.2; extra == \"test\"",
+        "mypy~=2.4.0; extra == \"test\"",
+        "matplotlib>=2.2; extra == \"docs\"",
+        "sphinx<7,>=2.3; extra == \"docs\"",
+        "sphinx_autodoc_typehints>=1.10; extra == \"docs\"",
+        "sphinx_rtd_theme>=0.4; extra == \"docs\"",
+        "nbsphinx~=0.9.3; extra == \"docs\"",
+        "ipykernel>=6; extra == \"docs\"",
+        "sphinxcontrib-svg2pdfconverter>=1.2.2; extra == \"docs\"",
+        "pyzx; extra == \"all\"",
+        "matplotlib>=2.2; extra == \"all\"",
+        "quimb>=1.4; extra == \"all\""
+      ],
+      "recorded_file_bytes": 1920433,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "qdk",
+      "normalized_name": "qdk",
+      "version": "1.34.0",
+      "classification": "transitive",
+      "required_by": [
+        "qsharp"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pyqir>=0.12.8,<0.13",
+        "qsharp-widgets==1.34.0 ; extra == 'jupyter'",
+        "qsharp-jupyterlab==1.34.0 ; extra == 'jupyter'",
+        "azure-quantum>=3.8.0 ; extra == 'azure'",
+        "qiskit>=1.2.2,<3.0.0 ; extra == 'qiskit'",
+        "cirq-core>=1.6.1,<1.8 ; extra == 'cirq'",
+        "cirq-ionq>=1.6.1,<1.8 ; extra == 'cirq'",
+        "ply>=3.11 ; extra == 'cirq'",
+        "pandas>=2.1 ; extra == 'qre'",
+        "cirq-core>=1.6.1,<1.8 ; extra == 'applications'",
+        "qodec[parsers]>=0.2.0.dev0,<0.3 ; platform_machine != 'ARM64' and platform_machine != 'aarch64' and extra == 'ec'",
+        "qodec>=0.2.0.dev0,<0.3 ; (platform_machine == 'ARM64' and extra == 'ec') or (platform_machine == 'aarch64' and extra == 'ec')",
+        "paulimer>=0.2.2 ; extra == 'ec'",
+        "binar>=0.1.2 ; extra == 'ec'",
+        "more-itertools>=10.0 ; extra == 'ec'",
+        "highspy>=1.11,<2 ; extra == 'ec'",
+        "numpy>=1.24 ; extra == 'ec'",
+        "scipy>=1.9 ; extra == 'ec'",
+        "qsharp-widgets==1.34.0 ; extra == 'all'",
+        "azure-quantum>=3.8.0 ; extra == 'all'",
+        "qiskit>=1.2.2,<3.0.0 ; extra == 'all'",
+        "cirq-core>=1.6.1,<1.8 ; extra == 'all'",
+        "cirq-ionq>=1.6.1,<1.8 ; extra == 'all'",
+        "pandas>=2.1 ; extra == 'all'",
+        "ply>=3.11 ; extra == 'all'",
+        "qsharp-jupyterlab==1.34.0 ; extra == 'all'",
+        "qodec[parsers]>=0.2.0.dev0,<0.3 ; platform_machine != 'ARM64' and platform_machine != 'aarch64' and extra == 'all'",
+        "qodec>=0.2.0.dev0,<0.3 ; (platform_machine == 'ARM64' and extra == 'all') or (platform_machine == 'aarch64' and extra == 'all')",
+        "paulimer>=0.2.2 ; extra == 'all'",
+        "binar>=0.1.2 ; extra == 'all'",
+        "more-itertools>=10.0 ; extra == 'all'",
+        "highspy>=1.11,<2 ; extra == 'all'",
+        "numpy>=1.24 ; extra == 'all'",
+        "scipy>=1.9 ; extra == 'all'"
+      ],
+      "recorded_file_bytes": 17050373,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "qref",
+      "normalized_name": "qref",
+      "version": "0.11.0",
+      "classification": "transitive",
+      "required_by": [
+        "bartiq",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "graphviz (>=0.20.3,<0.21.0)",
+        "pydantic (>=2.0,<3.0)"
+      ],
+      "recorded_file_bytes": 46078,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "qsharp",
+      "normalized_name": "qsharp",
+      "version": "1.31.0",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "qdk>=1.31.0",
+        "qdk[jupyter]; extra == \"jupyterlab\"",
+        "qdk[jupyter]; extra == \"widgets\"",
+        "qdk[qiskit]; extra == \"qiskit\"",
+        "qdk[cirq]; extra == \"cirq\"",
+        "qdk[qre]; extra == \"qre\""
+      ],
+      "recorded_file_bytes": 14771,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "qsharp-widgets",
+      "normalized_name": "qsharp-widgets",
+      "version": "1.34.0",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "anywidget>=0.9.21",
+        "jupyterlab; extra == 'dev'",
+        "watchfiles; extra == 'dev'"
+      ],
+      "recorded_file_bytes": 3061011,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "qualtran",
+      "normalized_name": "qualtran",
+      "version": "0.7.0",
+      "classification": "direct",
+      "required_by": [],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "attrs>=23.2.0",
+        "cachetools>=5.3",
+        "networkx",
+        "numpy<3.0,>=1.26",
+        "sympy",
+        "cirq-core~=1.4",
+        "fxpmath",
+        "galois",
+        "nbconvert",
+        "nbformat",
+        "notebook",
+        "pydot",
+        "ipython",
+        "matplotlib",
+        "ipywidgets",
+        "plotly",
+        "dash",
+        "quimb",
+        "qsharp",
+        "qsharp-widgets",
+        "qref==0.11.0",
+        "bartiq==0.12.1",
+        "pyzx",
+        "pennylane",
+        "protobuf",
+        "typing_extensions>=4.10.0",
+        "mpmath"
+      ],
+      "recorded_file_bytes": 3880730,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead.",
+      "project_purpose": "Register contracts, reversible decompositions and Cirq interoperability."
+    },
+    {
+      "distribution": "quimb",
+      "normalized_name": "quimb",
+      "version": "1.15.0",
+      "classification": "transitive",
+      "required_by": [
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "autoray>=0.8",
+        "cotengra>=0.7.1",
+        "cytoolz>=0.8.0",
+        "numba>=0.39",
+        "numpy>=1.17",
+        "psutil>=4.3.1",
+        "scipy>=1.16.0",
+        "tqdm>=4",
+        "mpi4py; extra == 'advanced-solvers'",
+        "petsc4py; extra == 'advanced-solvers'",
+        "slepc4py; extra == 'advanced-solvers'",
+        "astroid; extra == 'docs'",
+        "doc2dash>=2.4.1; extra == 'docs'",
+        "furo; extra == 'docs'",
+        "ipython!=8.7.0; extra == 'docs'",
+        "myst-nb; extra == 'docs'",
+        "setuptools-scm; extra == 'docs'",
+        "sphinx-autoapi; extra == 'docs'",
+        "sphinx-copybutton; extra == 'docs'",
+        "sphinx-design; extra == 'docs'",
+        "sphinx>=2.0; extra == 'docs'",
+        "autograd; extra == 'recommended'",
+        "cmaes; extra == 'recommended'",
+        "cotengrust; extra == 'recommended'",
+        "kahypar; extra == 'recommended'",
+        "matplotlib; extra == 'recommended'",
+        "networkx; extra == 'recommended'",
+        "plotly; extra == 'recommended'",
+        "pygraphviz; extra == 'recommended'",
+        "coverage; extra == 'tests'",
+        "pytest; extra == 'tests'",
+        "pytest-cov; extra == 'tests'"
+      ],
+      "recorded_file_bytes": 5681613,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "referencing",
+      "normalized_name": "referencing",
+      "version": "0.37.0",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema",
+        "jsonschema-specifications",
+        "jupyter-events"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "attrs>=22.2.0",
+        "rpds-py>=0.7.0",
+        "typing-extensions>=4.4.0; python_version < '3.13'"
+      ],
+      "recorded_file_bytes": 113790,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "requests",
+      "normalized_name": "requests",
+      "version": "2.34.2",
+      "classification": "transitive",
+      "required_by": [
+        "dash",
+        "jupyterlab-server",
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "charset_normalizer<4,>=2",
+        "idna<4,>=2.5",
+        "urllib3<3,>=1.26",
+        "certifi>=2023.5.7",
+        "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+        "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+      ],
+      "recorded_file_bytes": 232374,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "retrying",
+      "normalized_name": "retrying",
+      "version": "1.4.2",
+      "classification": "transitive",
+      "required_by": [
+        "dash"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 29308,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "rfc3339-validator",
+      "normalized_name": "rfc3339-validator",
+      "version": "0.1.4",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema",
+        "jupyter-events"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "six"
+      ],
+      "recorded_file_bytes": 4011,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "rfc3986-validator",
+      "normalized_name": "rfc3986-validator",
+      "version": "0.1.1",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema",
+        "jupyter-events"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 7476,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "rfc3987-syntax",
+      "normalized_name": "rfc3987-syntax",
+      "version": "1.1.0",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "lark>=1.2.2",
+        "pytest>=8.3.5; extra == 'testing'"
+      ],
+      "recorded_file_bytes": 17673,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "rpds-py",
+      "normalized_name": "rpds-py",
+      "version": "2026.9.1",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema",
+        "referencing"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 988499,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "rustworkx",
+      "normalized_name": "rustworkx",
+      "version": "0.18.1",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy>=1.16.0,<3",
+        "matplotlib>=3.0 ; extra == 'all'",
+        "pillow>=5.4 ; extra == 'all'",
+        "pillow>=5.4 ; extra == 'graphviz'",
+        "matplotlib>=3.0 ; extra == 'mpl'"
+      ],
+      "recorded_file_bytes": 6529519,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "scipy",
+      "normalized_name": "scipy",
+      "version": "1.18.1",
+      "classification": "transitive",
+      "required_by": [
+        "cirq-core",
+        "pennylane",
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "numpy<2.8,>=2.0.0",
+        "pytest>=8.0.0; extra == \"test\"",
+        "pytest-cov; extra == \"test\"",
+        "pytest-timeout; extra == \"test\"",
+        "pytest-xdist; extra == \"test\"",
+        "asv; extra == \"test\"",
+        "mpmath; extra == \"test\"",
+        "gmpy2; extra == \"test\"",
+        "threadpoolctl; extra == \"test\"",
+        "scikit-umfpack; extra == \"test\"",
+        "pooch; extra == \"test\"",
+        "hypothesis>=6.30; extra == \"test\"",
+        "array-api-strict>=2.3.1; extra == \"test\"",
+        "Cython; extra == \"test\"",
+        "meson; extra == \"test\"",
+        "ninja; sys_platform != \"emscripten\" and extra == \"test\"",
+        "scipy-doctest>=2.0.0; extra == \"test\"",
+        "sphinx<8.2.0,>=5.0.0; extra == \"doc\"",
+        "intersphinx_registry; extra == \"doc\"",
+        "pydata-sphinx-theme>=0.15.2; extra == \"doc\"",
+        "sphinx-copybutton; extra == \"doc\"",
+        "sphinx-design>=0.4.0; extra == \"doc\"",
+        "matplotlib>=3.5; extra == \"doc\"",
+        "numpydoc; extra == \"doc\"",
+        "jupytext; extra == \"doc\"",
+        "myst-nb>=1.2.0; extra == \"doc\"",
+        "pooch; extra == \"doc\"",
+        "jupyterlite-sphinx>=0.19.1; extra == \"doc\"",
+        "jupyterlite-pyodide-kernel; extra == \"doc\"",
+        "linkify-it-py; extra == \"doc\"",
+        "tabulate; extra == \"doc\"",
+        "click<8.3.0; extra == \"dev\"",
+        "spin; extra == \"dev\"",
+        "mypy==1.19.1; extra == \"dev\"",
+        "pyrefly==0.63.0; extra == \"dev\"",
+        "typing_extensions; extra == \"dev\"",
+        "types-psutil; extra == \"dev\"",
+        "pycodestyle; extra == \"dev\"",
+        "ruff>=0.12.0; extra == \"dev\"",
+        "cython-lint>=0.12.2; extra == \"dev\""
+      ],
+      "recorded_file_bytes": 70310281,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "scipy-openblas32",
+      "normalized_name": "scipy-openblas32",
+      "version": "0.3.34.481.6",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane-lightning"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 17752626,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "Send2Trash",
+      "normalized_name": "send2trash",
+      "version": "2.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest>=8; extra == \"test\"",
+        "pywin32>=305; sys_platform == \"win32\" and extra == \"nativelib\"",
+        "pyobjc>=9.0; sys_platform == \"darwin\" and extra == \"nativelib\""
+      ],
+      "recorded_file_bytes": 32662,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "setuptools",
+      "normalized_name": "setuptools",
+      "version": "84.2.1",
+      "classification": "transitive",
+      "required_by": [
+        "dash"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest!=8.1.*,>=6; extra == \"test\"",
+        "virtualenv>=13.0.0; extra == \"test\"",
+        "wheel>=0.44.0; extra == \"test\"",
+        "pip>=19.1; extra == \"test\"",
+        "packaging>=26.3; extra == \"test\"",
+        "jaraco.envs>=2.2; extra == \"test\"",
+        "pytest-xdist>=3; extra == \"test\"",
+        "jaraco.path>=3.7.2; extra == \"test\"",
+        "build[virtualenv]>=1.0.3; extra == \"test\"",
+        "filelock>=3.4.0; extra == \"test\"",
+        "ini2toml[lite]>=0.14; extra == \"test\"",
+        "tomli-w>=1.0.0; extra == \"test\"",
+        "pytest-timeout; extra == \"test\"",
+        "pytest-perf; sys_platform != \"cygwin\" and extra == \"test\"",
+        "jaraco.develop>=7.21; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == \"test\"",
+        "pytest-home>=0.5; extra == \"test\"",
+        "pytest-subprocess; extra == \"test\"",
+        "pyproject-hooks!=1.1; extra == \"test\"",
+        "jaraco.test>=5.5; extra == \"test\"",
+        "sphinx>=3.5; extra == \"doc\"",
+        "jaraco.packaging>=9.3; extra == \"doc\"",
+        "rst.linker>=1.9; extra == \"doc\"",
+        "furo; extra == \"doc\"",
+        "sphinx-lint; extra == \"doc\"",
+        "jaraco.tidelift>=1.4; extra == \"doc\"",
+        "pygments-github-lexers==0.0.5; extra == \"doc\"",
+        "sphinx-favicon; extra == \"doc\"",
+        "sphinx-inline-tabs; extra == \"doc\"",
+        "sphinx-reredirects; extra == \"doc\"",
+        "sphinxcontrib-towncrier; extra == \"doc\"",
+        "sphinx-notfound-page<2,>=1; extra == \"doc\"",
+        "pyproject-hooks!=1.1; extra == \"doc\"",
+        "towncrier<24.7; extra == \"doc\"",
+        "packaging>=26.3; extra == \"core\"",
+        "more_itertools>=8.8; extra == \"core\"",
+        "jaraco.text>=3.7; extra == \"core\"",
+        "importlib_metadata>=6; python_version < \"3.10\" and extra == \"core\"",
+        "tomli>=2.0.1; python_version < \"3.11\" and extra == \"core\"",
+        "wheel>=0.43.0; extra == \"core\"",
+        "jaraco.functools>=4; extra == \"core\"",
+        "more_itertools; extra == \"core\"",
+        "pytest-checkdocs>=2.14; extra == \"check\"",
+        "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+        "ruff>=0.13.0; sys_platform != \"cygwin\" and extra == \"check\"",
+        "pytest-cov; extra == \"cover\"",
+        "pytest-enabler>=3.4; extra == \"enabler\"",
+        "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\"",
+        "mypy==1.18.*; extra == \"type\"",
+        "importlib_metadata>=7.0.2; python_version < \"3.10\" and extra == \"type\"",
+        "jaraco.develop>=7.21; sys_platform != \"cygwin\" and extra == \"type\""
+      ],
+      "recorded_file_bytes": 2968767,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "six",
+      "normalized_name": "six",
+      "version": "1.17.0",
+      "classification": "transitive",
+      "required_by": [
+        "rfc3339-validator"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 37544,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "soupsieve",
+      "normalized_name": "soupsieve",
+      "version": "4.1.4",
+      "classification": "transitive",
+      "required_by": [
+        "beautifulsoup4"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 226890,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "stack-data",
+      "normalized_name": "stack-data",
+      "version": "0.6.3",
+      "classification": "transitive",
+      "required_by": [
+        "ipython"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "executing >=1.2.0",
+        "asttokens >=2.1.0",
+        "pure-eval",
+        "pytest ; extra == 'tests'",
+        "typeguard ; extra == 'tests'",
+        "pygments ; extra == 'tests'",
+        "littleutils ; extra == 'tests'",
+        "cython ; extra == 'tests'"
+      ],
+      "recorded_file_bytes": 74356,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "sympy",
+      "normalized_name": "sympy",
+      "version": "1.14.0",
+      "classification": "direct",
+      "required_by": [
+        "bartiq",
+        "cirq-core",
+        "qualtran"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "mpmath<1.4,>=1.1.0",
+        "pytest>=7.1.0; extra == \"dev\"",
+        "hypothesis>=6.70.0; extra == \"dev\""
+      ],
+      "recorded_file_bytes": 26696766,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead.",
+      "project_purpose": "Standard quantum Shor classical primality/perfect-power preprocessing; previously transitive, no installation change."
+    },
+    {
+      "distribution": "termcolor",
+      "normalized_name": "termcolor",
+      "version": "3.3.0",
+      "classification": "transitive",
+      "required_by": [
+        "diastatic-malt"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest; extra == 'tests'",
+        "pytest-cov; extra == 'tests'"
+      ],
+      "recorded_file_bytes": 17896,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "terminado",
+      "normalized_name": "terminado",
+      "version": "0.18.1",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server",
+        "jupyter-server-terminals"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "ptyprocess; os_name != 'nt'",
+        "pywinpty>=1.1.0; os_name == 'nt'",
+        "tornado>=6.1.0",
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx; extra == 'docs'",
+        "pre-commit; extra == 'test'",
+        "pytest-timeout; extra == 'test'",
+        "pytest>=7.0; extra == 'test'",
+        "mypy~=1.6; extra == 'typing'",
+        "traitlets>=5.11.1; extra == 'typing'"
+      ],
+      "recorded_file_bytes": 32384,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "tinycss2",
+      "normalized_name": "tinycss2",
+      "version": "1.5.1",
+      "classification": "transitive",
+      "required_by": [
+        "bleach"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "webencodings >=0.4",
+        "sphinx ; extra == \"doc\"",
+        "furo ; extra == \"doc\"",
+        "pytest ; extra == \"test\"",
+        "ruff ; extra == \"test\""
+      ],
+      "recorded_file_bytes": 108072,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "tomlkit",
+      "normalized_name": "tomlkit",
+      "version": "0.15.3",
+      "classification": "transitive",
+      "required_by": [
+        "pennylane"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 225214,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "toolz",
+      "normalized_name": "toolz",
+      "version": "1.2.0",
+      "classification": "transitive",
+      "required_by": [
+        "cytoolz"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 207609,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "tornado",
+      "normalized_name": "tornado",
+      "version": "6.6.2",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "jupyter-client",
+        "jupyter-server",
+        "jupyterlab",
+        "notebook",
+        "terminado"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 2099787,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "tqdm",
+      "normalized_name": "tqdm",
+      "version": "4.70.1",
+      "classification": "transitive",
+      "required_by": [
+        "cirq-core",
+        "pyzx",
+        "quimb"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "colorama; platform_system == \"Windows\"",
+        "requests; extra == \"discord\"",
+        "envwrap; extra == \"discord\"",
+        "slack-sdk; extra == \"slack\"",
+        "envwrap; extra == \"slack\"",
+        "requests; extra == \"telegram\"",
+        "envwrap; extra == \"telegram\"",
+        "ipywidgets>=6; extra == \"notebook\""
+      ],
+      "recorded_file_bytes": 230853,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "traitlets",
+      "normalized_name": "traitlets",
+      "version": "5.16.1",
+      "classification": "transitive",
+      "required_by": [
+        "ipykernel",
+        "ipython",
+        "ipywidgets",
+        "jupyter-builder",
+        "jupyter-client",
+        "jupyter-core",
+        "jupyter-events",
+        "jupyter-server",
+        "jupyterlab",
+        "matplotlib-inline",
+        "nbclient",
+        "nbconvert",
+        "nbformat"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "myst-parser; extra == 'docs'",
+        "pydata-sphinx-theme; extra == 'docs'",
+        "sphinx; extra == 'docs'",
+        "argcomplete>=3.0.3; (python_version < '3.12') and extra == 'test'",
+        "argcomplete>=3.5.2; (python_version >= '3.12') and extra == 'test'",
+        "mypy>=2.0; (implementation_name != 'pypy') and extra == 'test'",
+        "pre-commit; extra == 'test'",
+        "pytest-mock; extra == 'test'",
+        "pytest-mypy-testing; (implementation_name != 'pypy') and extra == 'test'",
+        "pytest<10.0,>=7.0; extra == 'test'"
+      ],
+      "recorded_file_bytes": 317260,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "typing_extensions",
+      "normalized_name": "typing-extensions",
+      "version": "4.16.0",
+      "classification": "transitive",
+      "required_by": [
+        "anyio",
+        "anywidget",
+        "beautifulsoup4",
+        "dash",
+        "galois",
+        "jupyter-client",
+        "pennylane",
+        "pydantic",
+        "pydantic-core",
+        "qualtran",
+        "typing-inspection"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 182344,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "typing-inspection",
+      "normalized_name": "typing-inspection",
+      "version": "0.4.5",
+      "classification": "transitive",
+      "required_by": [
+        "pydantic"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "typing-extensions>=4.15.0"
+      ],
+      "recorded_file_bytes": 54486,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "tzdata",
+      "normalized_name": "tzdata",
+      "version": "2026.6",
+      "classification": "transitive",
+      "required_by": [
+        "arrow",
+        "python-dateutil"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 527743,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "uri-template",
+      "normalized_name": "uri-template",
+      "version": "1.3.0",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "types-PyYAML ; extra == 'dev'",
+        "mypy ; extra == 'dev'",
+        "flake8 ; extra == 'dev'",
+        "flake8-annotations ; extra == 'dev'",
+        "flake8-bandit ; extra == 'dev'",
+        "flake8-bugbear ; extra == 'dev'",
+        "flake8-commas ; extra == 'dev'",
+        "flake8-comprehensions ; extra == 'dev'",
+        "flake8-continuation ; extra == 'dev'",
+        "flake8-datetimez ; extra == 'dev'",
+        "flake8-docstrings ; extra == 'dev'",
+        "flake8-import-order ; extra == 'dev'",
+        "flake8-literal ; extra == 'dev'",
+        "flake8-modern-annotations ; extra == 'dev'",
+        "flake8-noqa ; extra == 'dev'",
+        "flake8-pyproject ; extra == 'dev'",
+        "flake8-requirements ; extra == 'dev'",
+        "flake8-typechecking-import ; extra == 'dev'",
+        "flake8-use-fstring ; extra == 'dev'",
+        "pep8-naming ; extra == 'dev'"
+      ],
+      "recorded_file_bytes": 37145,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "urllib3",
+      "normalized_name": "urllib3",
+      "version": "2.8.0",
+      "classification": "transitive",
+      "required_by": [
+        "requests"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+        "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+        "h2<5,>=4; extra == 'h2'",
+        "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+        "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'"
+      ],
+      "recorded_file_bytes": 447014,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "wcwidth",
+      "normalized_name": "wcwidth",
+      "version": "0.9.5",
+      "classification": "transitive",
+      "required_by": [
+        "prompt-toolkit"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 3180749,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "webcolors",
+      "normalized_name": "webcolors",
+      "version": "25.10.0",
+      "classification": "transitive",
+      "required_by": [
+        "jsonschema"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 44582,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "webencodings",
+      "normalized_name": "webencodings",
+      "version": "0.6.1",
+      "classification": "transitive",
+      "required_by": [
+        "bleach",
+        "tinycss2"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "sphinx ; extra == \"doc\"",
+        "furo ; extra == \"doc\"",
+        "pytest ; extra == \"test\"",
+        "ruff ; extra == \"test\""
+      ],
+      "recorded_file_bytes": 27729,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "websocket-client",
+      "normalized_name": "websocket-client",
+      "version": "1.9.2",
+      "classification": "transitive",
+      "required_by": [
+        "jupyter-server"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest; extra == \"test\"",
+        "websockets; extra == \"test\"",
+        "python-socks; extra == \"optional\"",
+        "wsaccel; extra == \"optional\"",
+        "Sphinx>=6.0; extra == \"docs\"",
+        "sphinx_rtd_theme>=1.1.0; extra == \"docs\"",
+        "myst-parser>=2.0.0; extra == \"docs\""
+      ],
+      "recorded_file_bytes": 359921,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "Werkzeug",
+      "normalized_name": "werkzeug",
+      "version": "3.1.9",
+      "classification": "transitive",
+      "required_by": [
+        "dash",
+        "flask"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "markupsafe>=2.1.1",
+        "watchdog>=2.3 ; extra == \"watchdog\""
+      ],
+      "recorded_file_bytes": 768754,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "widgetsnbextension",
+      "normalized_name": "widgetsnbextension",
+      "version": "4.0.16",
+      "classification": "transitive",
+      "required_by": [
+        "ipywidgets"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [],
+      "recorded_file_bytes": 9240065,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    },
+    {
+      "distribution": "zipp",
+      "normalized_name": "zipp",
+      "version": "4.1.2",
+      "classification": "transitive",
+      "required_by": [
+        "importlib-metadata"
+      ],
+      "enabled_extras": [],
+      "site_packages": ".venv/lib/python3.13/site-packages",
+      "declared_requirements": [
+        "pytest!=8.1.*,>=6; extra == \"test\"",
+        "jaraco.itertools; extra == \"test\"",
+        "jaraco.functools; extra == \"test\"",
+        "more_itertools; extra == \"test\"",
+        "big-O; extra == \"test\"",
+        "pytest-ignore-flaky; extra == \"test\"",
+        "jaraco.test; extra == \"test\"",
+        "sphinx>=3.5; extra == \"doc\"",
+        "jaraco.packaging>=9.3; extra == \"doc\"",
+        "rst.linker>=1.9; extra == \"doc\"",
+        "furo; extra == \"doc\"",
+        "sphinx-lint; extra == \"doc\"",
+        "jaraco.tidelift>=1.4; extra == \"doc\"",
+        "pytest-checkdocs>=2.14; extra == \"check\"",
+        "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+        "pytest-cov; extra == \"cover\"",
+        "pytest-enabler>=3.4; extra == \"enabler\"",
+        "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\""
+      ],
+      "recorded_file_bytes": 23498,
+      "size_note": "Sum of RECORD sizes; excludes unrecorded files and filesystem allocation overhead."
+    }
+  ],
+  "actual_imports": {
+    "numpy": {
+      "version": "2.1.3",
+      "import_name": "numpy",
+      "module_file": ".venv/lib/python3.13/site-packages/numpy/__init__.py"
+    },
+    "cirq-core": {
+      "version": "1.7.0",
+      "import_name": "cirq",
+      "module_file": ".venv/lib/python3.13/site-packages/cirq/__init__.py"
+    },
+    "qualtran": {
+      "version": "0.7.0",
+      "import_name": "qualtran",
+      "module_file": ".venv/lib/python3.13/site-packages/qualtran/__init__.py"
+    },
+    "matplotlib": {
+      "version": "3.11.2",
+      "import_name": "matplotlib",
+      "module_file": ".venv/lib/python3.13/site-packages/matplotlib/__init__.py"
+    },
+    "psutil": {
+      "version": "7.2.2",
+      "import_name": "psutil",
+      "module_file": ".venv/lib/python3.13/site-packages/psutil/__init__.py"
+    },
+    "sympy": {
+      "version": "1.14.0",
+      "import_name": "sympy",
+      "module_file": ".venv/lib/python3.13/site-packages/sympy/__init__.py"
+    }
+  },
+  "validation": {
+    "smoke_checks": {
+      "hadamard_max_error": 1.1102230246251565e-16,
+      "negative_qft_max_error": 9.184850993605148e-17,
+      "qualtran_classical_cnot": true,
+      "qualtran_adjoint_cnot": true,
+      "qualtran_cirq_max_error": 0.0,
+      "qualtran_cirq_wire_mapping": true
+    },
+    "smoke_checks_passed": true,
+    "existing_project_tests_passed": 94,
+    "pip_check": "No broken requirements found.",
+    "globals_unchanged": "Global Python 3.13 retains NumPy 2.1.3; Cirq and Qualtran are absent there.",
+    "cd_algorithm_status": "Implemented elementary schoolbook baseline; C reference/statevector and arithmetic/basis_batch verified. Not the paper optimized circuit.",
+    "new_cd_tests_passed": 28,
+    "no_new_dependencies_for_cd_implementation": true,
+    "ef_status": "Concrete per-call gate/space/depth reports and monitored sequential TOML experiments implemented; arbitrary rotations remain unsynthesized.",
+    "source_translation_audit": {
+      "files": 24,
+      "docstrings": 158,
+      "english_comments": 42,
+      "functions": 127,
+      "block_notes": 186
+    },
+    "completed_ef_example_cases": 12,
+    "library_reuse_audit": "Cirq QFT shared by simulation and resource accounting; selected-candidate scoring and resource analysis are algorithm independent. No new packages installed; standard quantum Shor remains unimplemented.",
+    "current_goal": "Simulation code first; owner runs formal simulations; no final report generated in this phase.",
+    "paper_streaming_status": "Actual Algorithm 4.2-style reciprocal/control/low-block schedule; baseline arithmetic retained; fast subroutines not implemented.",
+    "shor_status": "Standard quantum Shor functional Cirq ArithmeticGate simulation; no elementary modular-exponent decomposition, full workspace or gate/depth count.",
+    "statistics_redesign": "101 regression tests passed; locked CSV append and manual plotting validated. No package installation/version changes."
+  },
+  "allocated_disk_usage": {
+    ".venv": {
+      "allocated_kib": 1135540,
+      "allocated_bytes": 1162792960
+    },
+    ".scratch/quantum-environment": {
+      "allocated_kib": 4156,
+      "allocated_bytes": 4255744
+    }
+  },
+  "project_source_import_sites": [
+    {
+      "file": "src/jacobi_factoring/algorithms/_common.py",
+      "line": 37,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "src/jacobi_factoring/algorithms/shor.py",
+      "line": 12,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/algorithms/shor.py",
+      "line": 150,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "src/jacobi_factoring/algorithms/shor.py",
+      "line": 95,
+      "distribution": "sympy",
+      "module": "sympy",
+      "import_name": "sympy"
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/_gates.py",
+      "line": 10,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/_gates.py",
+      "line": 11,
+      "distribution": "qualtran",
+      "module": "qualtran",
+      "imported_names": [
+        "Bloq",
+        "BloqBuilder",
+        "QUInt",
+        "Register",
+        "Signature"
+      ]
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/_gates.py",
+      "line": 12,
+      "distribution": "qualtran",
+      "module": "qualtran.bloqs.basic_gates",
+      "imported_names": [
+        "CNOT",
+        "Toffoli",
+        "XGate",
+        "ZGate"
+      ]
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/_gates.py",
+      "line": 147,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/_gates.py",
+      "line": 166,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/fourier.py",
+      "line": 10,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/circuits/fourier.py",
+      "line": 16,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/experiments/plotting.py",
+      "line": 13,
+      "distribution": "matplotlib",
+      "module": "matplotlib",
+      "import_name": "matplotlib"
+    },
+    {
+      "file": "src/jacobi_factoring/experiments/plotting.py",
+      "line": 15,
+      "distribution": "matplotlib",
+      "module": "matplotlib.pyplot",
+      "import_name": "plt"
+    },
+    {
+      "file": "src/jacobi_factoring/experiments/runner.py",
+      "line": 210,
+      "distribution": "psutil",
+      "module": "psutil",
+      "import_name": "psutil"
+    },
+    {
+      "file": "src/jacobi_factoring/experiments/runner.py",
+      "line": 276,
+      "distribution": "psutil",
+      "module": "psutil",
+      "import_name": "psutil"
+    },
+    {
+      "file": "src/jacobi_factoring/experiments/runner.py",
+      "line": 168,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "src/jacobi_factoring/experiments/workflows.py",
+      "line": 204,
+      "distribution": "psutil",
+      "module": "psutil",
+      "import_name": "psutil"
+    },
+    {
+      "file": "src/jacobi_factoring/resources/counting.py",
+      "line": 43,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/resources/models.py",
+      "line": 16,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/fourier.py",
+      "line": 66,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 15,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 36,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 54,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 63,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 64,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 80,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 117,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "src/jacobi_factoring/simulation/quantum_core.py",
+      "line": 118,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "scripts/check_quantum_environment.py",
+      "line": 33,
+      "distribution": "numpy",
+      "module": "numpy",
+      "import_name": "np"
+    },
+    {
+      "file": "scripts/check_quantum_environment.py",
+      "line": 34,
+      "distribution": "cirq-core",
+      "module": "cirq",
+      "import_name": "cirq"
+    },
+    {
+      "file": "scripts/check_quantum_environment.py",
+      "line": 35,
+      "distribution": "qualtran",
+      "module": "qualtran",
+      "import_name": "qualtran"
+    },
+    {
+      "file": "scripts/check_quantum_environment.py",
+      "line": 36,
+      "distribution": "qualtran",
+      "module": "qualtran.bloqs.basic_gates",
+      "imported_names": [
+        "CNOT"
+      ]
+    }
+  ],
+  "direct_application_distribution_count": 6,
+  "transitive_application_distribution_count": 158
+}

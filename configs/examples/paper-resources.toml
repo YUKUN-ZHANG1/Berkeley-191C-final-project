@@ -1,0 +1,18 @@
+[experiment]
+name = "paper-streaming-resources"
+kind = "resources"
+sweep = "block_width"
+bounds = [5]
+block_bits = [5, 6, 7]
+streaming_mode = "paper"
+gate_basis = "clifford_t"
+connectivity = "all_to_all"
+
+[limits]
+wall_seconds = 180
+case_seconds = 45
+memory_mib = 1024
+disk_mib = 32
+
+[[instances]]
+N = 45

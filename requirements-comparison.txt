@@ -1,0 +1,5 @@
+# Small workflow comparisons use the existing quantum and experiment environment.
+-r requirements-quantum.txt
+-r requirements-experiments.txt
+# Standard Shor classical primality/perfect-power preprocessing; already installed transitively.
+sympy==1.14.0

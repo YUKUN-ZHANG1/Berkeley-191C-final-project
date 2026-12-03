@@ -37,22 +37,22 @@ class FourierAssertionsMixin:
 class FourierReferenceTests(FourierAssertionsMixin, unittest.TestCase):
     """These checks run with the Python standard library alone."""
 
+    # Known spectra check normalization and output-label order
     def test_constant_and_alternating_phases_have_expected_peaks(self):
-        """Known spectra check normalization and output-label order."""
         for phases, peak in [([1] * 16, 0), ([1, -1] * 8, 8)]:
             expected = [0j] * 16
             expected[peak] = 1 + 0j
             self.assert_complex_vectors_close(dft_amplitudes(phases), expected)
 
+    # Checking imaginary amplitudes detects sign errors hidden by probabilities
     def test_asymmetric_real_phases_fix_the_fourier_sign(self):
-        """Checking imaginary amplitudes detects sign errors hidden by probabilities."""
         self.assert_complex_vectors_close(
             dft_amplitudes([1, -1, 1, 1]),
             [0.5, 0.5j, 0.5, -0.5j],
         )
 
+    # A positive complex tone must peak at y=1 for the negative transform
     def test_complex_tone_lands_at_positive_frequency(self):
-        """A positive complex tone must peak at y=1 for the negative transform."""
         self.assert_complex_vectors_close(
             dft_amplitudes([1, 1j, -1, -1j]), [0, 1, 0, 0],
         )
@@ -70,7 +70,7 @@ class FourierReferenceTests(FourierAssertionsMixin, unittest.TestCase):
         self.assertGreaterEqual(distribution.probability_seconds, 0)
 
     def test_probability_conversion_does_not_renormalize(self):
-        # Missing mass must remain visible, rather than silently becoming 1.
+        # Missing mass must remain visible, rather than silently becoming 1
         self.assertEqual(probabilities_from_amplitudes([0.5, 0.5j]), [0.25, 0.25])
 
     def test_invalid_phase_tables_are_rejected_by_both_backends(self):
@@ -90,8 +90,8 @@ class FourierReferenceTests(FourierAssertionsMixin, unittest.TestCase):
             with self.assertRaises(ValueError):
                 probabilities_from_amplitudes(amplitudes)
 
+    # An unavailable FFT dependency must not cause a silent DFT fallback
     def test_missing_numpy_keeps_dft_available_and_fft_explicit(self):
-        """An unavailable FFT dependency must not cause a silent DFT fallback."""
         with mock.patch.dict(sys.modules, {'numpy': None}):
             self.assertEqual(dft_amplitudes([1]), [1 + 0j])
             with self.assertRaisesRegex(ModuleNotFoundError, 'requirements-fft.txt'):

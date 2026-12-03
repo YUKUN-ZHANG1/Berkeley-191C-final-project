@@ -1,0 +1,19 @@
+[experiment]
+name = "probability-demo"
+kind = "probability"
+sweep = "bound"
+bounds = [5, 8]
+zero_phases = [1, -1]
+fourier_backend = "fft"
+shots = 1000
+seed = 191
+
+[limits]
+wall_seconds = 120
+case_seconds = 30
+memory_mib = 1024
+disk_mib = 32
+
+[[instances]]
+N = 45
+Q = 5

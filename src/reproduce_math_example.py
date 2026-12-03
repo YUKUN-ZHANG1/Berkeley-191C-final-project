@@ -1,15 +1,4 @@
-"""Reproduce the mathematical handout's data using Python's standard library.
-
-Run from any directory: python3 /path/to/src/reproduce_math_example.py
-The known Q is used for evaluation, not phase generation or reconstruction.
-CSV/JSON results are written by default. Use --latex-output to export tables
-to a separate local or Overleaf source project.
-
-The mathematical operations live in jacobi_factoring's group A modules; group B's
-simulation.fourier supplies direct DFT and optional FFT. This entry retains
-example orchestration and file exports. The CLI uses DFT for stable reference
-files. Python callers can select FFT with simulate(..., backend='fft').
-"""
+"""Reproduce the mathematical handout's data using Python's standard library."""
 from __future__ import annotations
 
 import argparse
@@ -24,28 +13,18 @@ from jacobi_factoring.postprocess import reconstruct
 from jacobi_factoring.simulation.fourier import fourier_distribution
 from jacobi_factoring.streaming import stream_trace
 
-# Keep the old import path available to existing readers and scripts.
 from jacobi_factoring.number_theory import jacobi
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
+# Compute a complete small-instance distribution and its success metrics [A01]
 def simulate(
     N: int, bound: int, Q: int, zero_phase: int = 1, *, backend: str = 'dft',
 ) -> dict:
-    """Compute a complete small-instance distribution and its success metrics.
-
-    N and bound determine the experiment; Q is used only to score its results.
-    The default DFT costs O(M**2); backend='fft' uses optional NumPy instead.
-    Returned dictionary and row fields preserve the original CSV/JSON schema.
-    For backend metadata and transform-stage timings, call fourier_distribution
-    directly; this reproduction wrapper keeps timing noise out of saved results.
-    """
-    # 1. Set the register convention and generate phases without known factors.
     ell, M = register_size(bound)
     phases, phase_rows = generate_phase_table(N, bound, zero_phase)
 
-    # 2. B computes the distribution; A reconstructs each measured denominator.
     distribution = fourier_distribution(phases, backend=backend)
     outcomes = []
     for y, amplitude in enumerate(distribution.amplitudes):
@@ -56,7 +35,6 @@ def simulate(
             numerator=fraction.numerator, denominator=fraction.denominator,
         ))
 
-    # 3. Introduce ground truth only after every candidate has been selected.
     outcomes = evaluate_outcomes(outcomes, N, Q)
     metrics = summarize_outcomes(outcomes)
     assert abs(metrics['total_probability'] - 1) < 1e-12
@@ -68,23 +46,23 @@ def simulate(
     )
 
 
+# Export nonempty reference rows in their existing field order [A01]
 def write_csv(path: Path, rows: list[dict]) -> None:
-    """Export nonempty reference rows in their existing field order."""
     with path.open('w', newline='', encoding='utf-8') as file:
         writer = csv.DictWriter(file, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
 
 
+# Show a positive sign explicitly in the optional document tables [A01]
 def latex_sign(value: int) -> str:
-    """Show a positive sign explicitly in the optional document tables."""
     return '+1' if value == 1 else str(value)
 
 
+# Export phase and outcome tables to a separate document source project [A01]
 def write_latex(data: dict, out: Path) -> None:
-    """Export phase and outcome tables to a separate document source project."""
     bound = data['B_max']
-    with (out / f'phases-b{bound}.tex').open('w') as file:
+    with (out/ f'phases-b{bound}.tex').open('w') as file:
         for row in data['phases']:
             file.write(f"{row['x']} & {row['bits']} & {row['gcd']} & "
                        f"${latex_sign(row['jacobi'])}$ & "
@@ -98,8 +76,8 @@ def write_latex(data: dict, out: Path) -> None:
                        f"{row['denominator']} \\\\\n")
 
 
+# Reproduce the two fixed Fourier examples and three streaming traces [A01]
 def main() -> None:
-    """Reproduce the two fixed Fourier examples and three streaming traces."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         '--latex-output', type=Path, default=None,
@@ -112,7 +90,6 @@ def main() -> None:
     if generated is not None:
         generated.mkdir(parents=True, exist_ok=True)
 
-    # Preserve the two published Fourier examples and their compact summaries.
     summaries = []
     for bound in [5, 8]:
         data = simulate(45, bound, 5)
@@ -125,7 +102,6 @@ def main() -> None:
             if key not in ['phases', 'outcomes']
         })
 
-    # Streaming traces are independent classical checks, not oracle circuits.
     for name, parameters in [
         ('u7', (45, 7, 3, 6)),
         ('u3', (45, 3, 2, 6)),
@@ -138,7 +114,6 @@ def main() -> None:
         ))
     (output / 'summary.json').write_text(json.dumps(summaries, indent=2) + '\n')
 
-    # Optional LaTeX macros belong in the separate document source workspace.
     macros = []
     for summary in summaries[:2]:
         tag = 'Five' if summary['B_max'] == 5 else 'Eight'
@@ -149,7 +124,6 @@ def main() -> None:
     if generated is not None:
         (generated / 'metrics.tex').write_text('\n'.join(macros) + '\n')
     print(json.dumps(summaries[:2], indent=2))
-
 
 if __name__ == '__main__':
     main()

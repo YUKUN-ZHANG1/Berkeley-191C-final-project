@@ -1,1 +1,1 @@
-"""Ideal DFT/FFT simulation; the small quantum-circuit core remains planned."""
+"""Ideal DFT/FFT distributions and gate-based quantum-core verification."""

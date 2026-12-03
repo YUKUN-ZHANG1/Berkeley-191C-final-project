@@ -1,0 +1,21 @@
+[experiment]
+name = "paper-streaming-quantum"
+kind = "quantum"
+sweep = "bound"
+bounds = [5, 8]
+zero_phases = [1, -1]
+oracle_mode = "arithmetic"
+simulation_backend = "basis_batch"
+streaming_mode = "paper"
+fourier_backend = "fft"
+verify_quantum = true
+
+[limits]
+wall_seconds = 180
+case_seconds = 45
+memory_mib = 1024
+disk_mib = 32
+
+[[instances]]
+N = 45
+Q = 5

@@ -1,0 +1,12 @@
+# Direct dependencies for the isolated C/D quantum environment (Python 3.13).
+# A/B's NumPy pin is reused; no global/user packages need to be installed.
+# Create .venv with python3.13 -m venv .venv, then run:
+# .venv/bin/python -m pip install -r requirements-quantum.txt
+# See requirements-quantum-lock.txt for the full validated environment snapshot.
+-r requirements-fft.txt
+
+# C: circuit construction, explicit qubit ordering, state-vector simulation.
+cirq-core==1.7.0
+
+# D: reversible components, decomposition, adjoints, and future resource analysis.
+qualtran==0.7.0

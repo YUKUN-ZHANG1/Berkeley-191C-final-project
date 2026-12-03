@@ -1,0 +1,20 @@
+[experiment]
+name = "quantum-demo"
+kind = "quantum"
+sweep = "bound"
+bounds = [5]
+zero_phases = [1, -1]
+oracle_mode = "arithmetic"
+simulation_backend = "basis_batch"
+fourier_backend = "fft"
+verify_quantum = true
+
+[limits]
+wall_seconds = 120
+case_seconds = 30
+memory_mib = 1024
+disk_mib = 32
+
+[[instances]]
+N = 45
+Q = 5

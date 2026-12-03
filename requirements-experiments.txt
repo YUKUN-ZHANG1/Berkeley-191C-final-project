@@ -1,0 +1,7 @@
+# Direct F dependencies, already present in the isolated quantum environment.
+-r requirements-fft.txt
+# Publication/export figures from saved experiment metrics.
+matplotlib==3.11.2
+# Process-tree RSS monitoring and available-memory preflight.
+psutil==7.2.2
+# Quantum/resource experiments additionally use requirements-quantum.txt.

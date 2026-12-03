@@ -1,1 +1,1 @@
-"""Planned experiments package; implementations are pending."""
+"""Validated configurations, budgeted experiment execution, and saved-result plots."""

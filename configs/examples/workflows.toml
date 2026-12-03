@@ -1,0 +1,27 @@
+# Explicit quantum-core demonstrations. Full workflow preprocessing defaults to true
+# when this defaults section does not disable it.
+[defaults]
+shots = 1024
+seed = 191
+preprocessing = false
+max_qubits = 20
+
+[[cases]]
+algorithm = "jacobi"
+N = 45
+bound = 5
+
+[[cases]]
+algorithm = "jacobi"
+N = 63
+bound = 7
+
+[[cases]]
+algorithm = "shor"
+N = 15
+base = 2
+
+[[cases]]
+algorithm = "shor"
+N = 45
+base = 2

@@ -1,0 +1,18 @@
+[experiment]
+name = "resource-demo"
+kind = "resources"
+sweep = "block_width"
+bounds = [5]
+block_bits = [5, 6, 7]
+zero_phases = [1]
+gate_basis = "clifford_t"
+connectivity = "all_to_all"
+
+[limits]
+wall_seconds = 120
+case_seconds = 30
+memory_mib = 1024
+disk_mib = 32
+
+[[instances]]
+N = 45

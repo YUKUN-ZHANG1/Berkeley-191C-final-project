@@ -1,0 +1,169 @@
+C/D dependency installation record -- 2026-12-02
+
+Environment and scope
+  Installed in this repository's isolated .venv using Python 3.13.1 on macOS arm64.
+  System site-packages and user site-packages are not inherited.
+  No global Python packages were installed, upgraded, or removed.
+  C implements circuit-core validation. D implements an elementary schoolbook
+  arithmetic oracle with clean-work verification, not the paper's optimized circuit.
+
+Direct dependencies (distribution name -> import name)
+  numpy==2.1.3 -> numpy
+    Reuses requirements-fft.txt. Arrays, FFT, complex128 states, numerical checks.
+  cirq-core==1.7.0 -> cirq
+    C: circuit construction, H/controlled-phase/SWAP, QFT, state-vector simulation.
+  qualtran==0.7.0 -> qualtran
+    D/E: Bloq/register descriptions, decomposition, adjoints and concrete gate accounting.
+
+Complete accounting
+  requirements-quantum.txt: the three quantum direct dependencies and their purposes.
+  requirements-quantum-lock.txt: all 164 application distributions, exactly pinned.
+    This snapshot targets macOS arm64 / Python 3.13.1, not every platform.
+  quantum-environment-inventory.json: all 165 distributions including bootstrap pip,
+    versions, direct/transitive/bootstrap classification, import-name mapping,
+    site-packages location, declared requirements, and active reverse dependencies.
+  There are now 159 transitive application dependencies; every one has a recorded parent.
+  Qualtran declares notebook, plotting, Q# and PennyLane dependencies. They were
+    installed to satisfy its package metadata, not chosen as extra project backends.
+  SymPy is present transitively through Cirq/Qualtran/Bartiq. QuPy and Qulacs were
+    not added. See the inventory's required_by fields for individual explanations.
+
+Imports and validation
+  scripts/check_quantum_environment.py actually imports numpy, cirq, qualtran,
+    and qualtran.bloqs.basic_gates.CNOT, verifying their paths are inside .venv.
+  It checks H/state order, negative QFT, a classical Bloq action, its adjoint,
+    and a Qualtran-to-Cirq CNOT operation. This remains a library-only smoke check.
+  Library import-time caches are redirected into .scratch/quantum-environment.
+  D's circuits/_gates.py imports NumPy and Qualtran to expose real decompositions;
+    C imports Cirq when constructing/simulating circuits. No new packages were added.
+  A/B's standard-library DFT remains available without quantum dependencies.
+  scripts/check_quantum_core.py compares C reference/statevector and D arithmetic/
+    basis_batch paths with B. The latter simulates every oracle X/CNOT/Toffoli/Z
+    exactly on basis branches, then runs the data QFT in Cirq. It is a specialized
+    gate simulator, not a dense state vector over all arithmetic work qubits.
+  Dense simulation limits include all data/work bits. E now counts the real decomposition under explicit connectivity/cost assumptions.
+
+Use from the repository root
+  .venv/bin/python scripts/check_quantum_environment.py
+  .venv/bin/python scripts/check_quantum_core.py
+  .venv/bin/python -m unittest discover -s tests -v
+  .venv/bin/python -m pip --no-cache-dir check
+  Or activate with source .venv/bin/activate, then use python normally.
+
+Recreate
+  python3.13 -m venv .venv
+  .venv/bin/python -m pip install -r requirements-quantum-lock.txt
+  On another platform, resolve requirements-quantum.txt in a fresh environment,
+    validate it, and generate a new platform-specific full snapshot.
+
+Remove after the project (instructions only; nothing is being removed now)
+  Close Python processes using .venv and deactivate it if active.
+  Delete this repository's .venv directory to remove all installed project packages.
+  Delete .scratch/quantum-environment if its local caches/reports are no longer useful.
+  Keep the small requirements/inventory files if future reproduction is needed.
+  Do not uninstall packages from the global interpreter or delete its base Python.
+
+Official references
+  https://quantumai.google/cirq/simulate/simulation
+  https://quantumai.google/reference/python/cirq/qft
+  https://qualtran.readthedocs.io/en/latest/Protocols.html
+  https://qualtran.readthedocs.io/en/latest/cirq_interop/cirq_interop.html
+
+E/F implementation additions (2026-12-02)
+  requirements-experiments.txt promotes two already installed transitive packages:
+    matplotlib==3.11.2 -> matplotlib / matplotlib.pyplot
+      Render saved success, classical timing, and quantum-resource metrics to PNG/PDF.
+    psutil==7.2.2 -> psutil
+      Available-RAM preflight and aggregate worker/child resident-memory monitoring.
+  No new package installation, version change, or global environment change was needed.
+  There are now five direct application distributions, 159 transitive distributions,
+    and bootstrap pip; all 164 application versions remain in the existing full lock.
+  quantum-environment-inventory.json records every direct source import and its line.
+  Local default output is ignored .scratch/experiments/<unique-run-id>/.
+  Workers are sequential; budgets cover wall time, per-case time, aggregate RSS,
+    per-run and total output storage, register size, branch count, and line routing.
+  RAM/storage polling is a soft limit (50 ms polling), not a hard OS allocation quota.
+    Available RAM must cover a conservative estimate plus 512 MiB OS headroom.
+  macOS process-tree inspection may need the desktop approval for execution outside
+    its restricted sandbox; permission failure stops the run and preserves a manifest.
+  Run: .venv/bin/python scripts/run_experiments.py configs/examples/probability.toml
+  Replace probability.toml with quantum.toml, resources.toml, or instances.toml.
+  Source snapshots, config, exact package versions, metrics, and logs are saved.
+  Failed/interrupted runs retain partial output; automatic restart/checkpoint restore
+    and disk-backed FFT are not implemented by this local in-memory baseline.
+  E includes cleanup gates and exact 7T/6CX/2H Toffoli decomposition. Arbitrary CP
+    rotation synthesis is unresolved: full T counts/depth are null rather than zero.
+  Scaling proxies are labeled separately. A Shor comparison requires an independently
+    supplied concrete report with matching assumptions; no Shor advantage is claimed.
+  Cleanup: the same .venv deletion removes all five direct packages and their extras;
+    remove only owned .scratch run folders after reviewing the saved compact results.
+
+Library reuse audit (2026-12-02)
+  No package was installed, upgraded, or removed; the five direct versions remain.
+  Cirq's QFT is now constructed once in circuits/fourier.py and shared by simulation
+    and resource accounting. The former quantum_core import remains compatible.
+  resources/counting.operations_from_cirq converts supported concrete decompositions
+    with an explicit qubit order; opaque arithmetic/measurement/unsupported rotations
+    are rejected, rather than treated as elementary gates with misleading costs.
+  resources/models.estimate_operation_resources analyzes gates independently of the
+    algorithm. evaluation.evaluate_outcomes accepts an already selected candidate
+    field and optional truth; these are reusable by a future standard quantum Shor.
+  The installed Qualtran 0.7.0 arithmetic Product and PlusEqualProduct have resource
+    call graphs but no gate decomposition. Add uses temporary ANDs with measurement
+    uncomputation. These cannot directly replace our coherent X/CX/CCX/Z evaluator.
+  GMP/gmpy2 provide fast classical Jacobi arithmetic, but no reversible quantum
+    circuit. gmpy2 was researched but not installed; the independent stdlib baseline
+    remains necessary. Qiskit was researched but not installed as a second framework.
+  Cirq's standard quantum Shor tutorial and Qualtran's ModExp are future references,
+    not implemented Shor backends in this project. Classical order search is not
+    being substituted for the future quantum order-finding circuit.
+  Validation: 74 full regression tests passed; dependency and shared-file checks pass.
+
+Current simulation scope (2026-12-02; supersedes earlier pending-Shor notes)
+  algorithms/jacobi.py now includes the paper's small-factor preprocessing,
+    arithmetic oracle using the paper streaming schedule, exact-QFT functional
+    simulation, measurement sampling and bounded-denominator reconstruction.
+  algorithms/shor.py now provides a small STANDARD QUANTUM Shor functional path
+    following Cirq's official ArithmeticGate example. It does not search for the
+    order classically, and does not provide a decomposed modular-exponent circuit.
+  sympy==1.14.0 -> sympy is promoted from transitive to direct for standard Shor
+    prime/perfect-power preprocessing. It was already installed; no packages changed.
+  requirements-comparison.txt records these workflow requirements. There are six
+    direct application distributions, 158 transitive distributions, and bootstrap pip.
+  scripts/simulate_factoring.py exposes both workflows with process/time/RSS/storage
+    budgets, source provenance, JSON output and a completion manifest.
+  Default preprocessing may end a tiny example classically; --skip-preprocessing
+    records an explicit quantum-core demonstration. Shor probabilities are conditional
+    on the selected base. Shots do not imply repeated attempts until success.
+  Fast parallel multiplication, near-linear reversible Jacobi, fast reciprocal/inverse
+    subroutines, and the paper's QFT resource optimization are outside implementation
+    scope. Exact QFT remains the functional simulator. Full Shor gate/depth/workspace
+    costs are unknown, not zero. Theoretical models are distinct from measurements.
+  README goal/usage update is explicitly authorized by the owner in this phase.
+  Validation: 94 tests passed; one 4-shot CLI preprocessing smoke check completed.
+  No final report or formal comparison study is produced now; the owner will run them.
+
+Statistics-only runner and editable flowchart (2026-12-02)
+  This section supersedes the earlier unique-run-directory, source snapshot,
+    manifest and automatic-figure descriptions above.
+  No package was installed, upgraded or removed. The isolated environment still
+    has six direct and 158 transitive application packages, plus bootstrap pip.
+  experiments/statistics.py uses standard-library csv, hashlib, importlib.metadata,
+    json, datetime, subprocess, uuid and POSIX fcntl for locked fixed-type CSVs.
+  experiments/workflows.py adds only standard-library dataclasses, tempfile,
+    time and tomllib. It reuses the existing psutil process/RSS monitor.
+  Single and batch simulations append to .scratch/statistics/<kind>.csv and
+    clean disposable worker files. Only scalar metrics, a compact histogram,
+    parameter/version/source metadata and short failure messages persist.
+  scripts/plot_statistics.py is a separate manual command. It reuses the installed
+    Matplotlib; simulation entry points never automatically call plotting.
+  Source import locations in quantum-environment-inventory.json were refreshed.
+  The external flowchart builder uses existing Matplotlib and Pillow (already a
+    transitive dependency), plus standard-library XML/HTML/CSV/URL tools. These are
+    diagram-build tools outside the repository, not new quantum runtime imports.
+    The Chinese font is the macOS system Arial Unicode font, not an installed package.
+  Editable diagrams.net XML, source/code index, HTML preview, PNGs and SVGs are
+    stored in the owner's separate project-review workspace. Runtime comments
+    reference stable diagram IDs; comment insertion is checked by Python AST equality.
+  Validation: 101 regression tests passed, including concurrent CSV appends,
+    repeated single/batch persistence, preflight limits and independent plotting.

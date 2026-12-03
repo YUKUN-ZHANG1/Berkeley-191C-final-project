@@ -19,8 +19,8 @@ from jacobi_factoring.streaming import stream_trace
 from reproduce_math_example import simulate
 
 
+# Independent reference: trial factorization and Euler's criterion
 def factored_jacobi(a, n):
-    """Independent reference: trial factorization and Euler's criterion."""
     result = 1
     p = 3
     while n > 1:
@@ -45,8 +45,8 @@ class MathematicsTests(unittest.TestCase):
             (root/'src').mkdir()
             script=root/'src/reproduce_math_example.py'
             shutil.copy2(source,script)
-            # The entry now imports the reusable mathematical package. Copy it
-            # with the script so this also checks execution outside the repo.
+            # The entry now imports the reusable mathematical package Copy it
+            # with the script so this also checks execution outside the repo
             shutil.copytree(
                 source.parent / 'jacobi_factoring',
                 root / 'src/jacobi_factoring',
@@ -63,8 +63,8 @@ class MathematicsTests(unittest.TestCase):
             summary=json.loads((root/'results/math-example/summary.json').read_text())
             self.assertAlmostEqual(summary[0]['recovery_probability'],0.5004401378489877)
 
+    # Sizing is exact, and encoding never replaces the endpoint with x=0
     def test_register_size_and_positive_input_encoding(self):
-        """Sizing is exact, and encoding never replaces the endpoint with x=0."""
         for bound in [1, 2, 3, 4, 5, 8, 15, 16, 2**60]:
             ell, M = register_size(bound)
             self.assertEqual(M, 2**ell)
@@ -88,8 +88,8 @@ class MathematicsTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 function(value, M)
 
+    # Both zero extensions retain each input and agree with independent Jacobi
     def test_phase_table_preserves_all_inputs_with_unit_phases(self):
-        """Both zero extensions retain each input and agree with independent Jacobi."""
         for N, bound in [(45, 5), (63, 7), (175, 7)]:
             ell, M = register_size(bound)
             for zero_phase in [-1, 1]:
@@ -109,10 +109,10 @@ class MathematicsTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 generate_phase_table(N, bound, zero_phase)
 
+    # Q scores a fixed candidate; it cannot change the reconstruction
     def test_candidate_checks_and_evaluation_are_separate(self):
-        """Q scores a fixed candidate; it cannot change the reconstruction."""
-        # These probabilities deliberately sum to 0.6. Evaluation must not hide
-        # missing mass by renormalizing, and must distinguish both success flags.
+        # These probabilities deliberately sum to 0.6 Evaluation must not hide
+        # missing mass by renormalizing, and must distinguish both success flags
         rows = [
             {'denominator': 1, 'probability': 0.1},
             {'denominator': 3, 'probability': 0.2},
@@ -133,7 +133,7 @@ class MathematicsTests(unittest.TestCase):
         other_truth = simulate(45, 5, Q=3)
         self.assertEqual(original['phases'], other_truth['phases'])
         for left, right in zip(original['outcomes'], other_truth['outcomes']):
-            # Only the exact-Q success flag may change when evaluation Q changes.
+            # Only the exact-Q success flag may change when evaluation Q changes
             self.assertEqual(
                 {key: value for key, value in left.items() if key != 'recover_Q'},
                 {key: value for key, value in right.items() if key != 'recover_Q'},
@@ -142,8 +142,8 @@ class MathematicsTests(unittest.TestCase):
             original['recovery_probability'], other_truth['recovery_probability'],
         )
 
+    # Check every saved phase, complex amplitude, candidate, and trace
     def test_reproduction_matches_saved_reference_data(self):
-        """Check every saved phase, complex amplitude, candidate, and trace."""
         results = Path(__file__).resolve().parents[1] / 'results/math-example'
         summaries = json.loads((results / 'summary.json').read_text())
         for summary in summaries[:2]:
@@ -174,8 +174,8 @@ class MathematicsTests(unittest.TestCase):
             self.assertEqual(rows, summary['trace'])
             self.assertEqual(s, summary['s'])
 
+    # One block requires no update; invalid widths fail before arithmetic
     def test_streaming_single_block_and_invalid_widths(self):
-        """One block requires no update; invalid widths fail before arithmetic."""
         self.assertEqual(stream_trace(5, 3, 3, 3), ([], 5))
         for parameters in [
             (45, 7, 0, 6), (45, 7, -1, 6), (45, 7, 3, 5),

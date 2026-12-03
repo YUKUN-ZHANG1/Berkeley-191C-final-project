@@ -1,0 +1,20 @@
+[experiment]
+name = "instance-demo"
+kind = "probability"
+sweep = "instance"
+fourier_backend = "fft"
+
+[[instances]]
+N = 45
+Q = 5
+bounds = [5]
+
+[[instances]]
+N = 63
+Q = 7
+bounds = [7]
+
+[[instances]]
+N = 175
+Q = 7
+bounds = [7]
