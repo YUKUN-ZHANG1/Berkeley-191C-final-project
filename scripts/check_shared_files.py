@@ -47,7 +47,9 @@ def main() -> int:
             errors.append(f'{name}: build or simulation intermediate')
         if any(part in {'.scratch', 'tmp', '__pycache__', '.venv'} for part in path.parts):
             errors.append(f'{name}: temporary workspace or cache')
-        if name.startswith('results/') and not name.startswith('results/math-example/'):
+        if name.startswith('results/') and not name.startswith(
+            ('results/math-example/', 'results/simulations-2026-12-03/')
+        ):
             errors.append(f'{name}: additional results need an explicit inclusion policy')
         if path.suffix.lower() in TEXT_SUFFIXES or path.name in {'README.md', 'LICENSE'}:
             try:

@@ -82,3 +82,7 @@ dist/
 /results/math-example/*
 !/results/math-example/*.csv
 !/results/math-example/*.json
+!/results/simulations-2026-12-03/
+/results/simulations-2026-12-03/*
+!/results/simulations-2026-12-03/*.csv
+!/results/simulations-2026-12-03/*.md
