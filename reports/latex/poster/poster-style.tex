@@ -1,0 +1,118 @@
+% Layout engine. For routine editing, change poster-config.tex or sections/*.tex.
+% Uses standard article + TikZ, with no custom class or external font dependency.
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.30em}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{0.35em}
+\setlength{\belowdisplayskip}{0.35em}
+\hypersetup{pdftitle={The Jacobi Factoring Circuit for N = P\texttwosuperior Q: Proofs, Verification and Exact Small-Case Behaviour},
+  pdfauthor={Brij Patel, Jeffrey Jin, Yukun Zhang}}
+
+\newsavebox{\PosterBodyBox}
+\newdimen\PosterAvailableHeight
+\newdimen\PosterMeasuredHeight
+
+\newcommand{\PosterHeader}{%
+  \fill[white] (0,0) rectangle (\PosterWidth,\PosterHeight);
+  \fill[PosterNavy] (0,0) rectangle (\PosterWidth,\PosterHeaderHeight);
+  \node[anchor=north,inner sep=0pt,text=white,align=center,
+    text width=40in,font=\fontsize{\PosterTitleSize}{89}\selectfont\bfseries]
+    at (21,0.67) {\mbox{\PosterTitle}};
+  \node[anchor=north,inner sep=0pt,text=white,align=center,
+    text width=40in,font=\fontsize{\PosterSubtitleSize}{65}\selectfont\bfseries]
+    at (21,1.95) {\PosterSubtitle};
+  \node[anchor=north,inner sep=0pt,text=white,align=center,
+    text width=40in,font=\fontsize{\PosterAuthorSize}{42}\selectfont]
+    at (21,3.05) {\PosterAuthors};
+  \node[anchor=north,inner sep=0pt,text=PosterGold,align=center,
+    text width=40in,font=\fontsize{\PosterAffiliationSize}{38}\selectfont]
+    at (21,3.72) {\PosterAffiliation\enspace\textbullet\enspace\PosterCourse};
+}
+
+% #1 first column, #2 number of columns, #3 top in inches, #4 parent heading.
+\newcommand{\PosterGroupHeading}[4]{%
+  \begingroup
+  \pgfmathsetmacro{\PosterColumnWidth}{%
+    (\PosterWidth-2*\PosterSideMargin-2*\PosterColumnGap)/3}
+  \pgfmathsetmacro{\PosterGroupLeft}{%
+    \PosterSideMargin+(#1-1)*(\PosterColumnWidth+\PosterColumnGap)}
+  \pgfmathsetmacro{\PosterGroupWidth}{%
+    #2*\PosterColumnWidth+(#2-1)*\PosterColumnGap}
+  \pgfmathsetlengthmacro{\PosterGroupTextWidth}{(\PosterGroupWidth-0.70)*1in}
+  \fill[PosterNavy,rounded corners=14pt]
+    (\PosterGroupLeft,#3)
+    rectangle ({\PosterGroupLeft+\PosterGroupWidth},
+               {#3+\PosterBlockHeaderHeight});
+  \node[anchor=west,inner sep=0pt,text=white,align=left,
+    text width=\PosterGroupTextWidth,
+    font=\fontsize{\PosterHeadingSize}{46}\selectfont\bfseries]
+    at ({\PosterGroupLeft+0.35},{#3+\PosterBlockHeaderHeight/2}) {#4};
+  \endgroup
+}
+
+% #1 column (1/2/3); #2 top in inches; #3 height in inches;
+% #4 heading; #5 body source file. The body is blank until that file is edited.
+\newcommand{\PosterBlock}[5]{%
+  \begingroup
+  \pgfmathsetmacro{\PosterColumnWidth}{%
+    (\PosterWidth-2*\PosterSideMargin-2*\PosterColumnGap)/3}
+  \pgfmathsetmacro{\PosterBlockLeft}{%
+    \PosterSideMargin+(#1-1)*(\PosterColumnWidth+\PosterColumnGap)}
+  \pgfmathsetlengthmacro{\PosterTextWidth}{%
+    (\PosterColumnWidth-2*\PosterBodyPadding)*1in}
+  \pgfmathsetlengthmacro{\PosterHeadingWidth}{%
+    (\PosterColumnWidth-0.70)*1in}
+  \pgfmathsetlengthmacro{\PosterContentHeight}{%
+    (#3-\PosterBlockHeaderHeight-\PosterBodyTopGap-\PosterBodyPadding)*1in}
+
+  % One clip gives the box rounded corners and a straight lower header edge.
+  \begin{scope}
+    \clip[rounded corners=14pt]
+      (\PosterBlockLeft,#2)
+      rectangle ({\PosterBlockLeft+\PosterColumnWidth},{#2+#3});
+    \fill[PosterGray]
+      (\PosterBlockLeft,#2)
+      rectangle ({\PosterBlockLeft+\PosterColumnWidth},{#2+#3});
+    \fill[PosterBlue]
+      (\PosterBlockLeft,#2)
+      rectangle ({\PosterBlockLeft+\PosterColumnWidth},
+                 {#2+\PosterBlockHeaderHeight});
+  \end{scope}
+
+  \node[anchor=west,inner sep=0pt,text=white,align=left,
+    text width=\PosterHeadingWidth,
+    font=\fontsize{\PosterHeadingSize}{46}\selectfont\bfseries]
+    at ({\PosterBlockLeft+0.35},{#2+\PosterBlockHeaderHeight/2}) {#4};
+
+  % Typeset and measure inside a text node, where TikZ restores normal fonts.
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt,text=PosterInk,
+    font=\normalfont\sffamily\fontsize{\PosterBodySize}{\PosterBodyLeading}\selectfont]
+    at ({\PosterBlockLeft+\PosterBodyPadding},
+        {#2+\PosterBlockHeaderHeight+\PosterBodyTopGap})
+    {\setbox\PosterBodyBox=\vbox{%
+       \hsize=\PosterTextWidth
+       \linewidth=\PosterTextWidth
+       \columnwidth=\PosterTextWidth
+       \textwidth=\PosterTextWidth
+       \setlength{\parskip}{0.30em}%
+       \setlength{\abovedisplayskip}{0.35em}%
+       \setlength{\belowdisplayskip}{0.35em}%
+       \setlength{\leftmargini}{1.15em}%
+       \input{#5}\par
+     }%
+     \PosterAvailableHeight=\PosterContentHeight\relax
+     \PosterMeasuredHeight=\dimexpr\ht\PosterBodyBox+\dp\PosterBodyBox\relax
+     \ifdim\PosterMeasuredHeight>\PosterAvailableHeight
+       \PackageError{jacobi-poster}{Content too tall in #5}{%
+         Shorten the content, reduce PosterBodySize/PosterBodyLeading,
+         or increase this block's height in main.tex.}%
+     \fi
+     \box\PosterBodyBox};
+  \endgroup
+}
+
+\newcommand{\PosterFooter}{%
+  \fill[PosterGold] (0.60,29.48) rectangle (41.40,29.62);
+}

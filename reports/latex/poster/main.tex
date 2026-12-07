@@ -1,0 +1,49 @@
+% Upload the project ZIP to Overleaf and compile this file with pdfLaTeX.
+% Finished page size: 42 inches wide x 30 inches high (landscape).
+\documentclass{article}
+\usepackage[paperwidth=42in,paperheight=30in,margin=0pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+
+\input{poster-config}
+\input{poster-style}
+
+\begin{document}
+\thispagestyle{empty}
+\null
+\begin{tikzpicture}[remember picture,overlay,x=1in,y=-1in]
+  \begin{scope}[shift={(current page.north west)}]
+    \PosterHeader
+
+    % LEFT COLUMN: column, top, height, heading, editable body file.
+    % Measurements below are in inches from the TOP of the finished page.
+    \PosterBlock{1}{5.10}{5.95}{\IntroductionHeading}
+      {sections/01-introduction.tex}
+    \PosterBlock{1}{11.60}{17.45}{\AlgorithmHeading}
+      {sections/02-paper-algorithm.tex}
+
+    % OUR SIMULATION: one parent heading spanning the middle and right columns.
+    % Area percentages are planning guides, not fixed layout constraints.
+    \PosterGroupHeading{2}{2}{5.10}{\SimulationHeading}
+
+    % MIDDLE COLUMN: methods and limitations.
+    \PosterBlock{2}{6.55}{10.10}{\MethodologyHeading}
+      {sections/03-simulation-methodology.tex}
+    \PosterBlock{2}{17.30}{11.75}{\LimitationsHeading}
+      {sections/04-simulation-limitations.tex}
+
+    % RIGHT COLUMN: simulation results, conclusion and references.
+    \PosterBlock{3}{6.55}{12.30}{\ResultsHeading}
+      {sections/05-results.tex}
+    \PosterBlock{3}{19.40}{4.50}{\ConclusionHeading}
+      {sections/06-conclusion.tex}
+    \PosterBlock{3}{24.45}{4.60}{\ReferencesHeading}
+      {sections/07-references.tex}
+
+    \PosterFooter
+  \end{scope}
+\end{tikzpicture}
+\end{document}
