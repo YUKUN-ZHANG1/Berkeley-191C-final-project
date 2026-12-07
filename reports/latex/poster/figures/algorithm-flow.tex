@@ -1,0 +1,60 @@
+\documentclass{article}
+\usepackage[paperwidth=11.6in,paperheight=4.30in,margin=0.12in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\definecolor{FlowBlue}{HTML}{234C88}
+\definecolor{FlowNavy}{HTML}{0C375D}
+\definecolor{FlowGold}{HTML}{FFA536}
+\definecolor{FlowInk}{HTML}{17263A}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\renewcommand{\familydefault}{\sfdefault}
+
+\begin{document}
+\noindent
+\begin{tikzpicture}[x=1in,y=1in,
+  font=\fontsize{26}{32}\selectfont,
+  stage/.style={draw=FlowBlue,line width=1.4pt,rounded corners=9pt,
+    fill=FlowBlue!5,text=FlowInk,align=center,text width=3.08in,
+    minimum height=1.60in,inner xsep=8pt,inner ysep=8pt},
+  arrow/.style={->,draw=FlowNavy,line width=2pt,>=stealth}]
+\node[stage] (prepare) at (1.66,0)
+  {\textbf{1. Prepare}\\[6pt]
+   $H^{\otimes\ell}|0^\ell\rangle$\\[4pt]
+   Uniform register};
+
+\node[stage,draw=FlowGold,fill=FlowGold!14] (phase) at (5.66,0)
+  {\textbf{2. Jacobi phase}\\[6pt]
+   $|x\rangle\mapsto j_N(x)|x\rangle$\\[4pt]
+   Clean workspace};
+
+\node[stage] (qft) at (9.66,0)
+  {\textbf{3. Inverse QFT}\\[6pt]
+   $\mathrm{QFT}^{-1}_M$\\[4pt]
+   Peaks near $k/Q$};
+
+\node[stage,fill=white] (measure) at (9.66,-2.22)
+  {\textbf{4. Measure}\\[6pt]
+   $y\in\{0,\ldots,M-1\}$\\[4pt]
+   Form $y/M$};
+
+\node[stage,fill=white] (recover) at (5.66,-2.22)
+  {\textbf{5. Reconstruct}\\[6pt]
+   $a/d\approx y/M$\\[4pt]
+   $d\le B_{\max}$};
+
+\node[stage,fill=white] (verify) at (1.66,-2.22)
+  {\textbf{6. Verify factor}\\[6pt]
+   $1<d<N,\quad d\mid N$\\[4pt]
+   Accept or repeat};
+
+\draw[arrow] (prepare.east) -- (phase.west);
+\draw[arrow] (phase.east) -- (qft.west);
+\draw[arrow] (qft.south) -- (measure.north);
+\draw[arrow] (measure.west) -- (recover.east);
+\draw[arrow] (recover.west) -- (verify.east);
+\end{tikzpicture}
+
+\end{document}

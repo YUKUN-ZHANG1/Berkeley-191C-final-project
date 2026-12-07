@@ -1,0 +1,185 @@
+{
+  "source": "quantum.csv",
+  "source_sha256": "293832122525c4e5561bc417831dc7fafe99722a1b34b4034b9b0f93eac6e13b",
+  "analysis_scope": "Recorded gate cases only; no new simulations or resource estimates",
+  "cases": 1272,
+  "distinct_N": 318,
+  "by_Q": {
+    "17": {
+      "inputs": 229,
+      "min_N_bits": 23,
+      "max_N_bits": 183
+    },
+    "31": {
+      "inputs": 89,
+      "min_N_bits": 20,
+      "max_N_bits": 39
+    }
+  },
+  "p_Q_equals_p_factor": true,
+  "p_Q_range": [
+    0.9006593015660812,
+    0.9550402646384506
+  ],
+  "noncoprime_fraction_range": [
+    0.0322265625,
+    0.060546875
+  ],
+  "max_amplitude_error": 2.830524433501838e-16,
+  "max_normalization_error": 1.7763568394002505e-15,
+  "all_ancilla_leakage_zero": true,
+  "bound_pairs": 636,
+  "bound_decreases": 636,
+  "bound_change_pp_range": [
+    -2.2754951523742073,
+    -0.14322814741200007
+  ],
+  "settings": [
+    {
+      "Q": 17,
+      "B_max": 35,
+      "zero_phase": -1,
+      "cases": 229,
+      "min_N_bits": 23,
+      "max_N_bits": 183,
+      "p_Q_min": 0.9427367714489496,
+      "p_Q_max": 0.9471721455017477,
+      "P_gt_M_cases": 199,
+      "P_gt_M_probability": 0.9471721455017477
+    },
+    {
+      "Q": 17,
+      "B_max": 35,
+      "zero_phase": 1,
+      "cases": 229,
+      "min_N_bits": 23,
+      "max_N_bits": 183,
+      "p_Q_min": 0.9504653726928699,
+      "p_Q_max": 0.9550402646384506,
+      "P_gt_M_cases": 199,
+      "P_gt_M_probability": 0.9550402646384506
+    },
+    {
+      "Q": 17,
+      "B_max": 61,
+      "zero_phase": -1,
+      "cases": 229,
+      "min_N_bits": 23,
+      "max_N_bits": 183,
+      "p_Q_min": 0.9404436533545951,
+      "p_Q_max": 0.9444753010303167,
+      "P_gt_M_cases": 199,
+      "P_gt_M_probability": 0.9444753010303167
+    },
+    {
+      "Q": 17,
+      "B_max": 61,
+      "zero_phase": 1,
+      "cases": 229,
+      "min_N_bits": 23,
+      "max_N_bits": 183,
+      "p_Q_min": 0.947987043791115,
+      "p_Q_max": 0.9521273843563726,
+      "P_gt_M_cases": 199,
+      "P_gt_M_probability": 0.9521273843563726
+    },
+    {
+      "Q": 31,
+      "B_max": 35,
+      "zero_phase": -1,
+      "cases": 89,
+      "min_N_bits": 20,
+      "max_N_bits": 39,
+      "p_Q_min": 0.9166005492270486,
+      "p_Q_max": 0.9330805752713037,
+      "P_gt_M_cases": 55,
+      "P_gt_M_probability": 0.9330805752713037
+    },
+    {
+      "Q": 31,
+      "B_max": 35,
+      "zero_phase": 1,
+      "cases": 89,
+      "min_N_bits": 20,
+      "max_N_bits": 39,
+      "p_Q_min": 0.9148376580491842,
+      "p_Q_max": 0.9319605706914058,
+      "P_gt_M_cases": 55,
+      "P_gt_M_probability": 0.9319605706914058
+    },
+    {
+      "Q": 31,
+      "B_max": 61,
+      "zero_phase": -1,
+      "cases": 89,
+      "min_N_bits": 20,
+      "max_N_bits": 39,
+      "p_Q_min": 0.900859755258232,
+      "p_Q_max": 0.9146917225474305,
+      "P_gt_M_cases": 55,
+      "P_gt_M_probability": 0.9146917225474305
+    },
+    {
+      "Q": 31,
+      "B_max": 61,
+      "zero_phase": 1,
+      "cases": 89,
+      "min_N_bits": 20,
+      "max_N_bits": 39,
+      "p_Q_min": 0.9006593015660812,
+      "p_Q_max": 0.9146472504044981,
+      "P_gt_M_cases": 55,
+      "P_gt_M_probability": 0.9146472504044981
+    }
+  ],
+  "phase_effects": [
+    {
+      "Q": 17,
+      "B_max": 35,
+      "paired_inputs": 229,
+      "plus_minus_min_pp": 0.3665130362781932,
+      "plus_minus_max_pp": 1.1801700071238264,
+      "plus_minus_median_pp": 0.7868119136702934,
+      "plus_better": 229,
+      "minus_better": 0
+    },
+    {
+      "Q": 17,
+      "B_max": 61,
+      "paired_inputs": 229,
+      "plus_minus_min_pp": 0.6241404684420915,
+      "plus_minus_max_pp": 0.9019709564545786,
+      "plus_minus_median_pp": 0.7652083326055825,
+      "plus_better": 229,
+      "minus_better": 0
+    },
+    {
+      "Q": 31,
+      "B_max": 35,
+      "paired_inputs": 89,
+      "plus_minus_min_pp": -0.9895535397955291,
+      "plus_minus_max_pp": 0.5540707586899507,
+      "plus_minus_median_pp": -0.11200045798979152,
+      "plus_better": 17,
+      "minus_better": 72
+    },
+    {
+      "Q": 31,
+      "B_max": 61,
+      "paired_inputs": 89,
+      "plus_minus_min_pp": -0.333724214757003,
+      "plus_minus_max_pp": 0.3266966598322263,
+      "plus_minus_median_pp": -0.0044472142932350245,
+      "plus_better": 16,
+      "minus_better": 73
+    }
+  ],
+  "P_gt_M_cases": 1016,
+  "plateau_reason": "For 1<=x<=M<P, (x/P^2)=1, so the extended Jacobi phase depends only on Q and sigma.",
+  "limitations": [
+    "Q=31 has inputs only from 20 to 39 bits; Q=17 reaches 183 bits.",
+    "B_max changes from 35 to 61 together with ell=11 to 12 and M=2048 to 4096.",
+    "Coincident points are repeated cases, not independent noisy measurements.",
+    "No new Shor data or full-core resource counts are present."
+  ]
+}

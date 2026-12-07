@@ -100,10 +100,11 @@
        \setlength{\abovedisplayskip}{0.35em}%
        \setlength{\belowdisplayskip}{0.35em}%
        \setlength{\leftmargini}{1.15em}%
-       \input{#5}\par
+       \input{\PosterSourceRoot#5}\par
      }%
      \PosterAvailableHeight=\PosterContentHeight\relax
      \PosterMeasuredHeight=\dimexpr\ht\PosterBodyBox+\dp\PosterBodyBox\relax
+     \typeout{Poster body #5: \the\PosterMeasuredHeight; available \the\PosterAvailableHeight}%
      \ifdim\PosterMeasuredHeight>\PosterAvailableHeight
        \PackageError{jacobi-poster}{Content too tall in #5}{%
          Shorten the content, reduce PosterBodySize/PosterBodyLeading,

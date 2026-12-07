@@ -100,8 +100,9 @@ scripts/                         Command-line entry points and developer checks
 configs/examples/                Runnable batch and sweep configurations
 tests/                           Mathematical, circuit, resource and workflow checks
 results/math-example/            Versioned small CSV/JSON reference dataset
+results/simulations-2026-12-07/   Expanded Jacobi gate/FFT results and provenance
 docs/                            Reviewed mathematical PDF exports
-reports/                         Existing project PDF
+reports/                         Project PDFs and shared sources under latex/
 figures/                         Shared-figure location; default plots are elsewhere
 requirements-*.txt               Direct dependency groups and full environment lock
 dependency-plan-quantum.txt       Dependency purposes and environment history
@@ -454,10 +455,47 @@ change it after staging. The existing `LICENSE`, reviewed PDFs and
 `results/math-example/` dataset remain versioned; they need no additional staging
 when unchanged. Additional shared result datasets need an explicit inclusion policy.
 
+## 9. Shared LaTeX and Overleaf
+
+The poster source is tracked under `reports/latex/poster/`. In the Overleaf
+project connected to this repository, select `reports/latex/poster/main.tex`
+as the main document and use pdfLaTeX. GitHub/Overleaf synchronization shares
+committed and pushed files; a local edit by itself is not an Overleaf update.
+
+The poster can be compiled from the repository root or its own directory.
+It resolves the chapter files and the vector PDFs in the root `figures/`
+directory in both cases. For example, a section can directly include
+`\includegraphics[width=0.95\linewidth]{fig3_jacobi_vs_shor.pdf}`.
+See `reports/latex/poster/README.md` for editing and build commands.
+
+Document source files are shared only under `reports/latex/`. Generated document
+PDFs and LaTeX build intermediates stay ignored there; the root `figures/*.pdf`
+files remain shared inputs. The existing report ZIP in `reports/` is retained
+as an explicitly allowed snapshot, rather than allowing arbitrary archives.
+
 Keep `.venv/`, `.scratch/`, caches, `.pyc` files, raw arrays, local statistics,
 preview plots, translations and external diagram/document build sources out of
 this implementation commit. The existing `.gitignore` covers local environments,
 scratch output and intermediates. Formal report/PDF changes are reviewed separately.
+
+## 10. Recorded simulation datasets
+
+[The expanded 7 December dataset](results/simulations-2026-12-07/README.md)
+contains 1,272 completed paper-style Jacobi gate cases over 318 integers
+(20-183 bits) and 363 separately executed FFT references. Every gate case
+also enabled FFT amplitude validation. The export includes parameters,
+execution provenance, audit metrics and file-integrity checks. It uses a
+compact schema with `p_Q` and `p_factor`; do not append it to the full runner
+statistics CSVs. Its README explains the columns and matching keys.
+
+The time-limited campaign left 909 additional FFT references and four resource
+jobs unrun. These files contain probabilities and classical simulator time/RSS,
+not additional quantum gate/depth/qubit counts. Local Windows runtime fixes are
+identified by hash but were not included in the export; the provenance record
+states the resulting reproduction limit.
+
+The earlier [3 December dataset](results/simulations-2026-12-03/README.md)
+remains unchanged.
 
 ## Source and attribution
 

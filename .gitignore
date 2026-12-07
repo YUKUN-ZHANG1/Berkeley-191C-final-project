@@ -61,15 +61,16 @@ dist/
 *.dvi
 *.ps
 *.latexmkrc.local
+*.md
 
-# Share English editions; local translations stay outside version control
-*-zh.*
-*_zh.*
-*-zh/
-
-# Local repository instructions
-/CONTRIBUTING.md
-/AGENTS.md
+# GitHub/Overleaf sources live here; generated PDFs and auxiliaries stay local.
+!/reports/latex/**/*.tex
+!/reports/latex/**/*.sty
+!/reports/latex/**/*.cls
+!/reports/latex/**/*.bib
+!/reports/latex/**/*.bst
+/reports/latex/**/*.pdf
+!/README.md
 
 # Figure previews are disposable; the vector figure is shared
 /figures/*.png
@@ -86,3 +87,8 @@ dist/
 /results/simulations-2026-12-03/*
 !/results/simulations-2026-12-03/*.csv
 !/results/simulations-2026-12-03/*.md
+!/results/simulations-2026-12-07/
+/results/simulations-2026-12-07/*
+!/results/simulations-2026-12-07/*.csv
+!/results/simulations-2026-12-07/*.json
+!/results/simulations-2026-12-07/*.md
