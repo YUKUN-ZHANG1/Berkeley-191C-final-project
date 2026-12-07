@@ -1,16 +1,32 @@
-% SIMULATION RESULTS BODY. Intentionally blank.
-% Planned content: experimental curves, theory/simulation comparisons, errors,
-% and explanations. Separate complete-distribution probabilities from sampling.
-% Upload vector PDF figures to figures/ and include them directly.
-% Add figure captions as ordinary text below the image, not as floating captions.
-%
-% Example table:
-% \begin{center}
-% \begin{tabular}{lrr}
-% \toprule
-% Method & Parameter & Success \\
-% \midrule
-% Example & 5 & 0.000 \\
-% \bottomrule
-% \end{tabular}
-% \end{center}
+\textbf{Complete main case.} $N=45$, $B_{\max}=5$, $\ell=m=5$,
+$\sigma=+1$, paper-style streaming:
+
+\begin{center}
+\setlength{\tabcolsep}{14pt}
+\begin{tabular}{lrlr}
+\toprule
+$p_Q$ & 0.50044 & $p_{\mathrm{factor}}$ & 0.63832\\
+Gates & 540,081 & Logical qubits & 2,741\\
+Depth & 160,969 & Max.\ amplitude error & $5.59\times10^{-17}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Resources include preparation, oracle cleanup and exact inverse QFT,
+with ideal rotations. Ancilla leakage: zero.
+
+\begin{center}
+\includegraphics[width=0.81\linewidth]{fig1_jacobi_bound_and_phase.pdf}
+\end{center}
+
+{\fontsize{22}{27}\selectfont
+$N=45$: full-distribution probabilities (bars) and 1000-shot frequencies
+with 95\% intervals (diamonds).
+\par}
+
+\textbf{Finite-size behaviour.} Raising $B_{\max}:5\to8$ lowers
+factor recovery $0.638\to0.543$ at $\sigma=+1$.
+
+\textbf{Shor comparison.} Conditional one-attempt factor recovery at
+$N=45$: Jacobi 0.638; Shor 0.322 (base $a=2$).
+Single-candidate reconstruction; Shor candidate multiples are not tested.

@@ -11,6 +11,9 @@ INTERMEDIATE_SUFFIXES = {
     '.aux', '.log', '.out', '.toc', '.fls', '.xdv', '.dvi', '.pyc', '.pyo',
     '.npy', '.npz', '.memmap', '.checkpoint', '.dat', '.bbl', '.blg', '.bcf',
 }
+DOCUMENT_SOURCE_SUFFIXES = {'.tex', '.sty', '.cls', '.bib', '.bst'}
+# Retain the report-source snapshot that was already added with the draft PDF.
+SHARED_REPORT_ARCHIVES = {'reports/Results and Methods partial (draft).zip'}
 
 
 # Reject Chinese in shared text, including source comments
@@ -36,8 +39,12 @@ def main() -> int:
             errors.append(f'{name}: exceeds the 10 MiB shared-file limit')
         if re.search(r'[\u3400-\u9fff]', name) or '-zh.' in name or '_zh.' in name:
             errors.append(f'{name}: use the English shared edition')
-        if path.suffix.lower() in {'.tex', '.sty', '.cls', '.bib', '.bst', '.zip'}:
-            errors.append(f'{name}: document source and Overleaf bundles belong outside this repository')
+        if path.suffix.lower() in DOCUMENT_SOURCE_SUFFIXES and not name.startswith('reports/latex/'):
+            errors.append(f'{name}: shared document sources belong under reports/latex/')
+        if path.suffix.lower() == '.zip' and name not in SHARED_REPORT_ARCHIVES:
+            errors.append(f'{name}: additional document archives need an explicit inclusion policy')
+        if name.startswith('reports/latex/') and path.suffix.lower() == '.pdf':
+            errors.append(f'{name}: generated document PDF; keep the build output local')
         if name.startswith('docs/') and path.suffix.lower() != '.pdf':
             errors.append(f'{name}: docs contains reviewed PDF exports only')
         if (
@@ -48,7 +55,8 @@ def main() -> int:
         if any(part in {'.scratch', 'tmp', '__pycache__', '.venv'} for part in path.parts):
             errors.append(f'{name}: temporary workspace or cache')
         if name.startswith('results/') and not name.startswith(
-            ('results/math-example/', 'results/simulations-2026-12-03/')
+            ('results/math-example/', 'results/simulations-2026-12-03/',
+             'results/simulations-2026-12-07/')
         ):
             errors.append(f'{name}: additional results need an explicit inclusion policy')
         if path.suffix.lower() in TEXT_SUFFIXES or path.name in {'README.md', 'LICENSE'}:

@@ -1,4 +1,4 @@
-% Upload the project ZIP to Overleaf and compile this file with pdfLaTeX.
+% Overleaf main document: reports/latex/poster/main.tex; compiler: pdfLaTeX.
 % Finished page size: 42 inches wide x 30 inches high (landscape).
 \documentclass{article}
 \usepackage[paperwidth=42in,paperheight=30in,margin=0pt]{geometry}
@@ -8,8 +8,16 @@
 \usepackage{tikz}
 \usepackage[hidelinks]{hyperref}
 
-\input{poster-config}
-\input{poster-style}
+% Support compilation from either the repository root or this poster directory.
+\IfFileExists{poster-config.tex}{%
+  \newcommand{\PosterSourceRoot}{}%
+}{%
+  \newcommand{\PosterSourceRoot}{reports/latex/poster/}%
+}
+\input{\PosterSourceRoot poster-config.tex}
+\input{\PosterSourceRoot poster-style.tex}
+% Reuse the repository's vector figures; no copying into the poster is needed.
+\graphicspath{{figures/}{../../../figures/}}
 
 \begin{document}
 \thispagestyle{empty}
@@ -20,9 +28,9 @@
 
     % LEFT COLUMN: column, top, height, heading, editable body file.
     % Measurements below are in inches from the TOP of the finished page.
-    \PosterBlock{1}{5.10}{5.95}{\IntroductionHeading}
+    \PosterBlock{1}{5.10}{4.55}{\IntroductionHeading}
       {sections/01-introduction.tex}
-    \PosterBlock{1}{11.60}{17.45}{\AlgorithmHeading}
+    \PosterBlock{1}{10.20}{18.85}{\AlgorithmHeading}
       {sections/02-paper-algorithm.tex}
 
     % OUR SIMULATION: one parent heading spanning the middle and right columns.
@@ -30,17 +38,17 @@
     \PosterGroupHeading{2}{2}{5.10}{\SimulationHeading}
 
     % MIDDLE COLUMN: methods and limitations.
-    \PosterBlock{2}{6.55}{10.10}{\MethodologyHeading}
+    \PosterBlock{2}{6.55}{10.30}{\MethodologyHeading}
       {sections/03-simulation-methodology.tex}
-    \PosterBlock{2}{17.30}{11.75}{\LimitationsHeading}
+    \PosterBlock{2}{17.40}{11.65}{\LimitationsHeading}
       {sections/04-simulation-limitations.tex}
 
     % RIGHT COLUMN: simulation results, conclusion and references.
-    \PosterBlock{3}{6.55}{12.30}{\ResultsHeading}
+    \PosterBlock{3}{6.55}{13.60}{\ResultsHeading}
       {sections/05-results.tex}
-    \PosterBlock{3}{19.40}{4.50}{\ConclusionHeading}
+    \PosterBlock{3}{20.70}{3.40}{\ConclusionHeading}
       {sections/06-conclusion.tex}
-    \PosterBlock{3}{24.45}{4.60}{\ReferencesHeading}
+    \PosterBlock{3}{24.65}{4.40}{\ReferencesHeading}
       {sections/07-references.tex}
 
     \PosterFooter

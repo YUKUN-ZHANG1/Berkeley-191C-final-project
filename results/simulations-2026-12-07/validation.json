@@ -1,0 +1,71 @@
+{
+  "validation_type": "export integrity and consistency checks; no simulation rerun",
+  "source_commit": "1e5ac85fe93d0afb6b8e533af6f621bce134262a",
+  "files_sha256": {
+    "quantum.csv": "293832122525c4e5561bc417831dc7fafe99722a1b34b4034b9b0f93eac6e13b",
+    "probability.csv": "60510bce02af660e503d5ee08642be51ce6eba251a5425bdf2ab48e893f4ad5a",
+    "audit.json": "7c7fb12172765c8d6152a27c3769cc2ce2cda76820b7d5f0ee31655d425fc2ac"
+  },
+  "rows": {
+    "quantum": 1272,
+    "probability": 363
+  },
+  "quantum_distinct_N": 318,
+  "probability_distinct_N": 91,
+  "N_bit_length_range": [
+    20,
+    183
+  ],
+  "B_max": [
+    35,
+    61
+  ],
+  "Q": [
+    17,
+    31
+  ],
+  "ell": [
+    11,
+    12
+  ],
+  "streamed_blocks": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    11,
+    12,
+    16,
+    17
+  ],
+  "complete_by_segment": {
+    "initial": 100,
+    "resume": 1535
+  },
+  "max_gate_amplitude_error": 2.830524433501838e-16,
+  "max_normalization_error": 1.7763568394002505e-15,
+  "max_matched_gate_fft_probability_delta": 1.5543122344752192e-15,
+  "peak_rss_bytes": 962174976,
+  "pending": {
+    "probability": 909,
+    "resources": 4
+  },
+  "checks": [
+    "exact row counts and unique case keys",
+    "prime factors and N=P^2Q",
+    "complete four-setting quantum grid for each N",
+    "finite metrics and probability bounds",
+    "register sizes and streamed-block counts",
+    "unit normalization and zero ancilla leakage",
+    "all independent FFT rows match a quantum key",
+    "audit aggregates agree with CSVs",
+    "no absolute personal paths or credential markers in CSVs",
+    "CSV and audit files copied byte for byte"
+  ],
+  "limitations": [
+    "The Windows runtime patch is identified by hash, but was not included in the source export.",
+    "Four resource jobs and 909 additional FFT-only cases did not run.",
+    "This migration does not reproduce the original simulations."
+  ]
+}

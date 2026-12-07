@@ -1,11 +1,17 @@
-% SIMULATION LIMITATIONS BODY. Intentionally blank.
-% Planned content: computational resource limits, any approximations, and
-% differences from actual quantum hardware or the original paper's construction.
-% If describing the implementation, distinguish ordinary arithmetic from the
-% paper's fast-subroutine instantiation and its theoretical complexity bounds.
-%
-% Example of a compact bullet list:
-% \begin{itemize}
-%   \item First limitation.
-%   \item Second limitation.
-% \end{itemize}
+\textbf{Resource scope.} Full-core costs cover only $N=45$ (6 bits).
+Toffoli/SWAP gates are decomposed; ideal rotations count once.
+The complete T-count remains unknown.
+
+\begin{center}
+\includegraphics[width=0.92\linewidth]{fig5_streaming_reduction_scaling.pdf}
+\end{center}
+
+{\fontsize{22}{27}\selectfont
+Reduction only, $m=3$, $N=2^n-1$, native gates. Blue: basic streaming;
+orange: paper-style cleanup/reuse. Short Jacobi and H/QFT are excluded.
+\par}
+
+\textbf{Measured saving.} At $n=18$, paper-style reduction uses 14,748
+versus 21,780 gates (32\% fewer), but more qubits and depth.
+Workspace is constant in $n$ at fixed $m=3$; this does not establish
+near-linear space in $m$.

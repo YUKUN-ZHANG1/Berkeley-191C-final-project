@@ -1,17 +1,49 @@
-% PAPER ALGORITHM BODY. Intentionally blank.
-% Mathematical packages amsmath and amssymb are already loaded.
-%
-% Example of the key identity, valid on coprime inputs:
-% \[
-% \left(\frac{x}{N}\right)
-% =\left(\frac{x}{P}\right)^2\left(\frac{x}{Q}\right)
-% =\left(\frac{x}{Q}\right),\qquad\gcd(x,N)=1.
-% \]
-%
-% Example of a numbered list:
-% \begin{enumerate}
-%   \item Prepare a uniform superposition.
-%   \item Apply the Jacobi phase oracle.
-%   \item Apply the QFT and measure.
-%   \item Reconstruct a denominator by continued fractions.
-% \end{enumerate}
+\textbf{Hidden character.} For $\gcd(x,N)=1$,
+\[
+\left(\frac{x}{N}\right)
+=\left(\frac{x}{P}\right)^2\left(\frac{x}{Q}\right)
+=\chi_Q(x).
+\]
+Prepare a uniform superposition, apply the Jacobi phase, then use Fourier
+sampling to reveal frequencies near $k/Q$. Zero Jacobi symbols receive a
+declared phase $\sigma\in\{+1,-1\}$ so the oracle remains unitary.
+
+\begin{center}
+\includegraphics[width=\linewidth]{poster_algorithm_flow.pdf}
+\end{center}
+
+{\fontsize{22}{27}\selectfont
+Quantum core and classical reconstruction. The Jacobi phase is computed
+using streaming reduction, short Jacobi evaluation and uncomputation.
+Register label $0$ represents the positive input $x=M$.
+\par}
+
+\textbf{Reconstruction.} With
+$\ell=\lfloor2\log_2 B_{\max}\rfloor+1$ and $M=2^\ell>B_{\max}^2$,
+reconstruct the nearest reduced $a/d$ to $y/M$, $d\le B_{\max}$.
+Accept $d$ only when $1<d<N$ and $d\mid N$.
+
+\textbf{Why it works.} Quadratic Gauss sums produce Fourier peaks [1].
+In the two-prime case with $B_{\max}=Q$, the relative finite-window error
+and the noncoprime-input correction vanish as $P,Q$ grow.
+The resulting success lower bound approaches $4/\pi^2$.
+
+\textbf{The paper's resource theorem.} For $n$-bit $N$ and $Q<2^m$,
+the constructive bound is [1]
+\[
+G=\widetilde O(n),\qquad S=\widetilde O(m),\qquad
+D=\widetilde O(m+n/m).
+\]
+Here $\widetilde O$ allows polylogarithmic factors. Achieving the full
+bound requires four circuit ingredients:
+\begin{enumerate}
+\setlength{\itemsep}{0pt}
+\setlength{\parsep}{0pt}
+\setlength{\topsep}{0.15em}
+\item Streaming reduction, control cleanup and block reuse.
+\item Fast reversible multiplication and matching inverse/division routines.
+\item Near-linear reversible Jacobi evaluation on short inputs.
+\item Efficient approximate QFT with a controlled error budget.
+\end{enumerate}
+Among these efficiency ingredients, we implement item 1. Multiplication,
+short Jacobi and QFT use elementary methods.

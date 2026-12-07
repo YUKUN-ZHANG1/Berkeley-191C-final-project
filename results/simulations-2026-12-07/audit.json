@@ -1,0 +1,68 @@
+{
+  "source_commit": "1e5ac85fe93d0afb6b8e533af6f621bce134262a",
+  "source_hashes": {
+    "initial": "8483a30413eb1ebec0f3047b2466b7b9e1d992d26a8b728979cb0c33f98e6721",
+    "resume": "91041099f914c84ba952e360b625fedddfdb89dd616e9d7d3f82700444020e7a"
+  },
+  "windows_runtime_patch_sha256": "f76fa61c97bdc0433d682614d84293fd7b5862a52ca31be2810c8d2436296803",
+  "windows_runtime_patch_local_path": "runs/windows-formal-20261207T133443Z/source.patch",
+  "software": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "cirq-core": "1.7.0",
+    "qualtran": "0.7.0",
+    "psutil": "7.2.2",
+    "matplotlib": "3.11.2",
+    "sympy": "1.14.0"
+  },
+  "started": {
+    "initial": "20261207T130604Z",
+    "resume": "20261207T133443Z"
+  },
+  "finished": {
+    "initial": "2026-12-07T13:23:32.286746+00:00",
+    "resume": "2026-12-07T17:59:59.511911+00:00"
+  },
+  "state": {
+    "initial": "failed",
+    "resume": "budget_exhausted"
+  },
+  "elapsed_seconds": {
+    "initial": 1047.7123330000322,
+    "resume": 15916.503970499965
+  },
+  "deadline_utc": "2026-12-07T18:00:00+00:00",
+  "local_raw_runs": {
+    "initial": "runs/windows-formal-20261207T130604Z",
+    "resume": "runs/windows-formal-20261207T133443Z"
+  },
+  "raw_csv_sha256": {
+    "initial": {
+      "quantum.csv": "7f060c9d5cb8ebd2805714afa293be2a4c8dda37629b0ed7de77342378641c77"
+    },
+    "resume": {
+      "probability.csv": "dcff191cb75b348baa7725d93e9755a22eb22043c9546e40fdf7032b0a88d8b0",
+      "quantum.csv": "fb0a5140680ab48d70465b60260c07f446c478115808f07d83c69ce07064ae41"
+    }
+  },
+  "complete": {
+    "quantum": 1272,
+    "probability": 363
+  },
+  "complete_by_segment": {
+    "initial": 100,
+    "resume": 1535
+  },
+  "excluded_recorded": {
+    "probability/not_run_budget": 21
+  },
+  "pending": {
+    "probability": 909,
+    "resources": 4
+  },
+  "max_gate_amplitude_error": 2.830524433501838e-16,
+  "max_normalization_error": 1.7763568394002505e-15,
+  "max_matched_gate_fft_probability_delta": 1.5543122344752192e-15,
+  "peak_rss_bytes": 962174976,
+  "n_points": 318
+}
